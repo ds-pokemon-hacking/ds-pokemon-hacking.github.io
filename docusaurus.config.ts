@@ -68,6 +68,22 @@ const config: Config = {
             from: ['/getting-started/bw/', '/getting-started/b2w2/'],
             to: '/docs/generation-v/guides/getting_started/',
           },
+          {
+            from: ['/docs/generation-iv/resources/common_scripts/'],
+            to: '/docs/generation-iv/resources/global_scripts/',
+          },
+          {
+            from: ['/docs/generation-iv/resources/common_scripts/dp-common_scripts/'],
+            to: '/docs/generation-iv/resources/global_scripts/dp-global_scripts/',
+          },
+          {
+            from: ['/docs/generation-iv/resources/common_scripts/hgss-common_scripts/'],
+            to: '/docs/generation-iv/resources/global_scripts/hgss-global_scripts/',
+          },
+          {
+            from: ['/docs/generation-iv/resources/common_scripts/pt-common_scripts/'],
+            to: '/docs/generation-iv/resources/global_scripts/pt-global_scripts/',
+          },
         ],
       },
     ],
