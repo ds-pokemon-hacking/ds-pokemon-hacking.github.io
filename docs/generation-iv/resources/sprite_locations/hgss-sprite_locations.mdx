@@ -725,6 +725,8 @@ For example, Cheryl's overworld ID `141` uses `1_62`, member `62` of `/a/0/8/1`.
 
 Each row lists one graphics file and the overworld IDs that use it. Trainer class IDs are listed separately for the Battle Frontier and eyes-met trainer objects in map event files.
 
+The Frontier column lists explicit entries in overlay 80's class-to-OW table (`0x11748` / RAM `0x0223B628`, HeartGold US, decompressed), including classes not used by vanilla Frontier trainers. Missing classes fall back to **OW 3**. Scientists (class 41) fall back because the table contains Super Nerd (class 78) instead. See [Frontier mappings and the Scientist correction](/docs/generation-iv/guides/overworld_sprites#battle-frontier-trainer-overworlds).
+
 <details>
 <summary>Click to view details (NPCs & objects)</summary>
 
@@ -921,7 +923,7 @@ Each row lists one graphics file and the overworld IDs that use it. Trainer clas
 | Pokémon Center NPC (Blue-haired) | 1_135 | 337 | - | - |
 | Pokémon Center NPC (Brown-haired) | 1_134 | 336 | - | - |
 | Pokemon League Door | 1_112 | 290 | - | - |
-| Pokémon Ranger (female) / Ace Trainer (female) / Bird Keeper (female) | 1_14 | 14 | 40, 25, 69 | - |
+| Pokémon Ranger (female) / Ace Trainer (female) / Bird Keeper (female) | 1_14 | 14 | 40, 25, 30 | - |
 | Pokémon Ranger (male) / Ace Trainer (male) / Dragon Tamer | 1_10 | 11 | 39, 24, 29 | - |
 | Policeman | 1_37 | 34 | 38 | 38 |
 | Primo | 1_189 | 384 | - | - |

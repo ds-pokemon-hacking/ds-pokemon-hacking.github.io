@@ -174,6 +174,7 @@ If the two frames are different you can set the OW movement to *20-Running Up, D
   - [Effects](#properties-effects)
   - [Graphics behavior](#properties-graphics-behavior)
   - [Rendering setup](#properties-rendering-setup)
+- [Battle Frontier trainer overworlds](#battle-frontier-trainer-overworlds)
 - [Following Pokémon](#following-pokémon)
 - [Adding new Overworlds](#overworld-expansion)
 
@@ -376,6 +377,105 @@ Copy properties from a vanilla OW with matching graphics and animation, then adj
 Example: replace an unused Bulbasaur with an ordinary NPC
 
 For the original `1_201.BTX0` example, the graphics member is 201 (`C9 00`). Its OW entry has graphics at overlay offset `0x22EC4` and properties at `0x22EC6`. After replacing its assets with a compatible ordinary NPC, replace properties `25 4E` with `00 00`. The equivalent properties offsets for graphics members 202/203 are `0x22ECC` / `0x22ED2`. Save the decompressed overlay and rebuild the ROM.
+
+#### Battle Frontier trainer overworlds
+
+Frontier trainers use a separate **trainer class → OW ID** mapping in overlay 80. Classes missing from this table use **OW 3 (male School Kid)**. Edit the mapping to change a class's appearance; replacing its graphics instead affects every OW using those graphics.
+
+**Vanilla bug:** Scientists use class 41, but the table maps Super Nerd class 78 to OW 29 instead. To give Scientists OW 29, replace `4E 00` with `29 00` at decompressed overlay 80 offset `0x11810` / RAM `0x0223B6F0`. Leave the following `1D 00` (OW 29) unchanged.
+
+<details>
+<summary>Table locations and relocation (HeartGold US)</summary>
+
+Each table contains **63 four-byte entries**: a two-byte trainer class followed by a two-byte OW ID, with no terminator. Locations below are **file offset / RAM address**; overlay offsets require decompression.
+
+| Detail | Overlay 80 (Frontier) | ARM9 (field-script lookup) |
+| --- | --- | --- |
+| Table | `0x11748 / 0x0223B628` | `0xFBFEC / 0x020FBFEC` |
+| Table pointer | `0x44C / 0x0222A32C` | `0x4B608 / 0x0204B608` |
+| Table + 2 pointer | `0x450 / 0x0222A330` | `0x4B60C / 0x0204B60C` |
+| Count instruction | `0x442 / 0x0222A322` | `0x4B5FE / 0x0204B5FE` |
+
+When relocating a table, update both pointers to its new RAM address and that address + 2. When expanding it, also update the count in `cmp r2, #63` (`3F 2A`; this instruction supports counts up to 255).
+
+The near-duplicate ARM9 table serves field command 412, operation 41; this operation is not called in vanilla HGSS field scripts. Changing ARM9 table does not change the Frontier mapping. The duplicate *may* be leftover Diamond/Pearl-era Battle Tower infrastructure; but this is not proven.
+
+</details>
+
+<details>
+<summary>Original class-to-OW mappings</summary>
+
+These are the table entries, including classes not used by vanilla Frontier trainers. IDs are decimal. For the corresponding graphics, see [Sprite Locations (HGSS)](/docs/generation-iv/resources/sprite_locations/hgss-sprite_locations#overworld-sprites).
+
+| Row | Trainer class (overlay 80) | OW ID |
+| ---: | --- | ---: |
+| 0 | 90 (Pokémon Trainer) | 141 |
+| 1 | 91 (Pokémon Trainer) | 142 |
+| 2 | 92 (Pokémon Trainer) | 143 |
+| 3 | 93 (Pokémon Trainer) | 144 |
+| 4 | 94 (Pokémon Trainer) | 145 |
+| 5 | 2 (Youngster) | 4 |
+| 6 | 3 (Lass) | 6 |
+| 7 | 60 (School Kid) | 3 |
+| 8 | 61 (School Kid) | 8 |
+| 9 | 32 (Rich Boy) | 62 |
+| 10 | 33 (Lady) | 63 |
+| 11 | 4 (Camper) | 52 |
+| 12 | 5 (Picnicker) | 53 |
+| 13 | 44 (Tuber) | 1 |
+| 14 | 45 (Tuber) | 2 |
+| 15 | 20 (Pokéfan) | 15 |
+| 16 | 21 (Pokéfan) | 16 |
+| 17 | 81 (Waiter) | 59 |
+| 18 | 26 (Waitress) | 60 |
+| 19 | 16 (Pokémon Breeder) | 9 |
+| 20 | 17 (Pokémon Breeder) | 12 |
+| 21 | 83 (Cameraman) | 23 |
+| 22 | 84 (Reporter) | 22 |
+| 23 | 71 (Rancher) | 41 |
+| 24 | 18 (Cowgirl) | 42 |
+| 25 | 12 (Cyclist) | 38 |
+| 26 | 13 (Cyclist) | 39 |
+| 27 | 14 (Black Belt) | 51 |
+| 28 | 10 (Battle Girl) | 7 |
+| 29 | 27 (Veteran) | 17 |
+| 30 | 35 (Socialite) | 37 |
+| 31 | 49 (Psychic) | 70 |
+| 32 | 50 (Psychic) | 70 |
+| 33 | 39 (Pokémon Ranger) | 11 |
+| 34 | 40 (Pokémon Ranger) | 14 |
+| 35 | 24 (Ace Trainer) | 11 |
+| 36 | 25 (Ace Trainer) | 14 |
+| 37 | 53 (Ace Trainer) | 68 |
+| 38 | 54 (Ace Trainer) | 69 |
+| 39 | 29 (Dragon Tamer) | 11 |
+| 40 | 6 (Bug Catcher) | 5 |
+| 41 | 28 (Ninja Boy) | 1 |
+| 42 | 19 (Jogger) | 45 |
+| 43 | 11 (Fisherman) | 54 |
+| 44 | 46 (Sailor) | 56 |
+| 45 | 9 (Hiker) | 20 |
+| 46 | 48 (Ruin Maniac) | 50 |
+| 47 | 52 (Guitarist) | 10 |
+| 48 | 37 (Collector) | 19 |
+| 49 | 57 (Roughneck) | 31 |
+| 50 | 78 (Super Nerd) | 29 |
+| 51 | 34 (Gentleman) | 36 |
+| 52 | 59 (Worker) | 40 |
+| 53 | 58 (Clown) | 43 |
+| 54 | 38 (Policeman) | 34 |
+| 55 | 51 (PI) | 62 |
+| 56 | 30 (Bird Keeper) | 14 |
+| 57 | 80 (Parasol Lady) | 55 |
+| 58 | 36 (Beauty) | 13 |
+| 59 | 7 (Aroma Lady) | 12 |
+| 60 | 85 (Idol) | 35 |
+| 61 | 15 (Artist) | 44 |
+| 62 | 22 (Poké Kid) | 71 |
+
+Only row 56 differs: Bird Keeper class 30 in overlay 80, class 69 in ARM9. Both tables omit Scientist class 41.
+
+</details>
 
 #### Following Pokémon
 
