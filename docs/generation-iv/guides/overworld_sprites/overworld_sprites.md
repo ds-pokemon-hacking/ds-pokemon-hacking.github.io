@@ -380,34 +380,39 @@ For the original `1_201.BTX0` example, the graphics member is 201 (`C9 00`). Its
 
 #### Battle Frontier trainer overworlds
 
-Frontier trainers use a separate **trainer class → OW ID** mapping in overlay 80. Classes missing from this table use **OW 3 (male School Kid)**. Edit the mapping to change a class's appearance; replacing its graphics instead affects every OW using those graphics.
+Overlay 80 maps **trainer class** to **Frontier OW ID**. Overlay 42 maps **Frontier OW ID** to **graphics index** in [`/a/1/7/9`](/docs/generation-iv/resources/sprite_locations/hgss-sprite_locations#other-overworld-sprites). Although vanilla Frontier OW IDs generally correspond to their field OW counterparts, the two systems have independent definitions and graphics. Editing the field sprite in `/a/0/8/1` leaves the Frontier sprite unchanged.
 
-**Vanilla bug:** Scientists use class 41, but the table maps Super Nerd class 78 to OW 29 instead. To give Scientists OW 29, replace `4E 00` with `29 00` at decompressed overlay 80 offset `0x11810` / RAM `0x0223B6F0`. Leave the following `1D 00` (OW 29) unchanged.
+A missing class defaults to **Frontier OW 3 (male School Kid)**. A Frontier OW ID missing from overlay 42 defaults to **graphics index 0 (player)**.
+
+**Vanilla bug:** Scientists use class 41, but the table maps Super Nerd class 78 to Frontier OW 29 instead. To give Scientists Frontier OW 29, replace `4E 00` with `29 00` at decompressed overlay 80 offset `0x11810` / RAM `0x0223B6F0`. Leave the following `1D 00` (Frontier OW 29) unchanged.
 
 <details>
 <summary>Table locations and relocation (HeartGold US)</summary>
 
-Each table contains **63 four-byte entries**: a two-byte trainer class followed by a two-byte OW ID, with no terminator. Locations below are **file offset / RAM address**; overlay offsets require decompression.
+Each row in these tables contains four bytes (two times two byte values). There are no terminators. Locations are **file offset / RAM address** (decompressed overlays).
 
-| Detail | Overlay 80 (Frontier) | ARM9 (field-script lookup) |
-| --- | --- | --- |
-| Table | `0x11748 / 0x0223B628` | `0xFBFEC / 0x020FBFEC` |
-| Table pointer | `0x44C / 0x0222A32C` | `0x4B608 / 0x0204B608` |
-| Table + 2 pointer | `0x450 / 0x0222A330` | `0x4B60C / 0x0204B60C` |
-| Count instruction | `0x442 / 0x0222A322` | `0x4B5FE / 0x0204B5FE` |
+| Detail | Overlay 80 (trainer class to Frontier OW ID) | Overlay 42 (Frontier OW ID to graphics index) | ARM9 (field-script trainer class to OW ID) |
+| --- | --- | --- | --- |
+| Table | `0x11748 / 0x0223B628` | `0x2B40 / 0x02229BA0` | `0xFBFEC / 0x020FBFEC` |
+| Table pointer | `0x44C / 0x0222A32C` | `0x618 / 0x02227678` | `0x4B608 / 0x0204B608` |
+| Table + 2 pointer | `0x450 / 0x0222A330` | `0x61C / 0x0222767C` | `0x4B60C / 0x0204B60C` |
+| Count instruction | `0x442 / 0x0222A322` | `0x60C / 0x0222766C` | `0x4B5FE / 0x0204B5FE` |
+| Rows searched | 63 (`3F 2A`) | 153 (`99 2A`) | 63 (`3F 2A`) |
 
-When relocating a table, update both pointers to its new RAM address and that address + 2. When expanding it, also update the count in `cmp r2, #63` (`3F 2A`; this instruction supports counts up to 255).
+When relocating a table, update both pointers to its new RAM address and that address + 2. When expanding the class-to-Frontier-OW table, also update the count in `cmp r2, #63` (`3F 2A`; this instruction supports counts up to 255). The game only allows for graphics indices **0–152** (Overlay 42 table), even if you add files to the archive.
 
-The near-duplicate ARM9 table serves field command 412, operation 41; this operation is not called in vanilla HGSS field scripts. Changing ARM9 table does not change the Frontier mapping. The duplicate *may* be leftover Diamond/Pearl-era Battle Tower infrastructure; but this is not proven.
+Overlay 42 has 81 distinct mappings followed by 72 zero-filled rows. For example, writing `58 01 39 00` at `0x2C84` maps Frontier OW 344 to index 57 (palette 127, image 128). To use it for Black Belt, write `58 01` at `0x117B6` in overlay 80.
+
+The near-duplicate ARM9 table serves field command 412, operation 41. Vanilla HGSS field scripts do not call this operation. Editing the ARM9 table leaves the Frontier mapping unchanged. The ARM9 duplicate *may* be leftover Diamond/Pearl-era Battle Tower infrastructure; but this is not proven.
 
 </details>
 
 <details>
-<summary>Original class-to-OW mappings</summary>
+<summary>Original class-to-Frontier-OW mappings</summary>
 
-These are the table entries, including classes not used by vanilla Frontier trainers. IDs are decimal. For the corresponding graphics, see [Sprite Locations (HGSS)](/docs/generation-iv/resources/sprite_locations/hgss-sprite_locations#overworld-sprites).
+These are the table entries, including classes not used by vanilla Frontier trainers. IDs are decimal. For the graphics, see [Other Overworld Sprites](/docs/generation-iv/resources/sprite_locations/hgss-sprite_locations#other-overworld-sprites).
 
-| Row | Trainer class (overlay 80) | OW ID |
+| Row | Trainer class (overlay 80) | Frontier OW ID |
 | ---: | --- | ---: |
 | 0 | 90 (Pokémon Trainer) | 141 |
 | 1 | 91 (Pokémon Trainer) | 142 |
