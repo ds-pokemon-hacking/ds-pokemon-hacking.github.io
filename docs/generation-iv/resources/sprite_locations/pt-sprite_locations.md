@@ -4,6 +4,8 @@ tags:
   - Resource (Platinum)
 ---
 
+import FilterableSortableTable from '/src/components/FilterableSortableTable';
+
 # Sprite Locations (Platinum)
 
 > Author(s): [0zone](https://github.com/0zone) (rewritten community document), Tartar, Hibiki, [MrHam88](https://github.com/DevHam88) (reformatted for wiki)  
@@ -964,6 +966,180 @@ This can be done by exporting the front sprite palette and importing it over the
   - 404 - Rotom Grass
   - 411 - Galactic Team Set of 4
   - 412 - Galactic Team Set of 3
+
+</details>
+
+### Other Overworld Sprites
+**Location**: `/graphic/wifi2dchar.narc`
+
+These 2D sprites are separate from the [standard field overworld sprites](#overworld-sprites) in `/data/mmodel/mmodel.narc`.
+
+Overlay 63 maps overworld IDs to all 151 graphics indices at `0x2B40 / 0x0222D9A0` (file offset / RAM address). Each entry contains a 2-byte overworld ID followed by a 2-byte graphics index.
+
+Graphics index `i` selects palette `2i + 13` and image `2i + 14`.
+
+<details>
+<summary>Click to view details</summary>
+
+Members 0–2 contain a cell (RECN), animation (RNAN) and image (RGCN). Members 3–12 are five cell and animation pairs.
+
+<FilterableSortableTable>
+
+| Sprite | Graphics index | Overworld ID | Palette (RLCN) | Image (RGCN) |
+| --- | --- | --- | --- | --- |
+| Lucas (Pt) | 0 | 0 | wifi2dchar_13 | wifi2dchar_14 |
+| Dawn (Pt) | 1 | 97 | wifi2dchar_15 | wifi2dchar_16 |
+| School Kid (male) | 2 | 3 | wifi2dchar_17 | wifi2dchar_18 |
+| Bug Catcher | 3 | 5 | wifi2dchar_19 | wifi2dchar_20 |
+| Ace Trainer (male) | 4 | 11 | wifi2dchar_21 | wifi2dchar_22 |
+| Roughneck | 5 | 31 | wifi2dchar_23 | wifi2dchar_24 |
+| Ruin Maniac | 6 | 50 | wifi2dchar_25 | wifi2dchar_26 |
+| Black Belt | 7 | 51 | wifi2dchar_27 | wifi2dchar_28 |
+| Rich Boy | 8 | 62 | wifi2dchar_29 | wifi2dchar_30 |
+| Psychic (male) | 9 | 70 | wifi2dchar_31 | wifi2dchar_32 |
+| Lass | 10 | 6 | wifi2dchar_33 | wifi2dchar_34 |
+| Battle Girl | 11 | 7 | wifi2dchar_35 | wifi2dchar_36 |
+| Beauty | 12 | 13 | wifi2dchar_37 | wifi2dchar_38 |
+| Ace Trainer (female) | 13 | 14 | wifi2dchar_39 | wifi2dchar_40 |
+| Idol (female) | 14 | 35 | wifi2dchar_41 | wifi2dchar_42 |
+| Socialite | 15 | 37 | wifi2dchar_43 | wifi2dchar_44 |
+| Cowgirl | 16 | 42 | wifi2dchar_45 | wifi2dchar_46 |
+| Rich Lady | 17 | 63 | wifi2dchar_47 | wifi2dchar_48 |
+| Youngster | 18 | 4 | wifi2dchar_49 | wifi2dchar_50 |
+| School Kid (female) | 19 | 8 | wifi2dchar_51 | wifi2dchar_52 |
+| Camper (male) | 20 | 52 | wifi2dchar_53 | wifi2dchar_54 |
+| Picnicker (female) | 21 | 53 | wifi2dchar_55 | wifi2dchar_56 |
+| Twin | 22 | 2 | wifi2dchar_57 | wifi2dchar_58 |
+| Pokéfan (male) | 23 | 15 | wifi2dchar_59 | wifi2dchar_60 |
+| Pokéfan (female) | 24 | 16 | wifi2dchar_61 | wifi2dchar_62 |
+| Waiter | 25 | 59 | wifi2dchar_63 | wifi2dchar_64 |
+| Waitress | 26 | 60 | wifi2dchar_65 | wifi2dchar_66 |
+| Pokémon Breeder (male) | 27 | 9 | wifi2dchar_67 | wifi2dchar_68 |
+| Pokémon Breeder (female) | 28 | 12 | wifi2dchar_69 | wifi2dchar_70 |
+| Cameraman | 29 | 23 | wifi2dchar_71 | wifi2dchar_72 |
+| Reporter (female) | 30 | 22 | wifi2dchar_73 | wifi2dchar_74 |
+| Rancher (male) | 31 | 41 | wifi2dchar_75 | wifi2dchar_76 |
+| Cyclist (male) | 32 | 38 | wifi2dchar_77 | wifi2dchar_78 |
+| Cyclist (female) | 33 | 39 | wifi2dchar_79 | wifi2dchar_80 |
+| Veteran (male) | 34 | 17 | wifi2dchar_81 | wifi2dchar_82 |
+| Ace Trainer Snowy (male) | 35 | 68 | wifi2dchar_83 | wifi2dchar_84 |
+| Ace Trainer Snowy (female) | 36 | 69 | wifi2dchar_85 | wifi2dchar_86 |
+| Ninja Boy / Baby Boy | 37 | 1 | wifi2dchar_87 | wifi2dchar_88 |
+| Jogger (male) | 38 | 45 | wifi2dchar_89 | wifi2dchar_90 |
+| Fisherman | 39 | 54 | wifi2dchar_91 | wifi2dchar_92 |
+| Sailor | 40 | 56 | wifi2dchar_93 | wifi2dchar_94 |
+| Hiker | 41 | 20 | wifi2dchar_95 | wifi2dchar_96 |
+| Guitarist / Bird Keeper | 42 | 10 | wifi2dchar_97 | wifi2dchar_98 |
+| Collector (male) | 43 | 19 | wifi2dchar_99 | wifi2dchar_100 |
+| Scientist (male) | 44 | 29 | wifi2dchar_101 | wifi2dchar_102 |
+| Gentleman | 45 | 36 | wifi2dchar_103 | wifi2dchar_104 |
+| Worker (male) | 46 | 40 | wifi2dchar_105 | wifi2dchar_106 |
+| Clown | 47 | 43 | wifi2dchar_107 | wifi2dchar_108 |
+| Policeman | 48 | 34 | wifi2dchar_109 | wifi2dchar_110 |
+| Parasol Lady | 49 | 55 | wifi2dchar_111 | wifi2dchar_112 |
+| Poké Kid (Pikachu Costume) | 50 | 71 | wifi2dchar_113 | wifi2dchar_114 |
+| Cheryl | 51 | 141 | wifi2dchar_115 | wifi2dchar_116 |
+| Riley | 52 | 142 | wifi2dchar_117 | wifi2dchar_118 |
+| Marley | 53 | 143 | wifi2dchar_119 | wifi2dchar_120 |
+| Buck | 54 | 144 | wifi2dchar_121 | wifi2dchar_122 |
+| Mira | 55 | 145 | wifi2dchar_123 | wifi2dchar_124 |
+| Tower Tycoon Palmer | 56 | 169 | wifi2dchar_125 | wifi2dchar_126 |
+| Torchic | 57 | 78 | wifi2dchar_127 | wifi2dchar_128 |
+| Artist (male) | 58 | 44 | wifi2dchar_129 | wifi2dchar_130 |
+| Scientist (female) | 59 | 30 | wifi2dchar_131 | wifi2dchar_132 |
+| Baby in a Stroller | 60 | 81 | wifi2dchar_133 | wifi2dchar_134 |
+| Briefcase | 61 | 174 | wifi2dchar_135 | wifi2dchar_136 |
+| Drifloon | 62 | 185 | wifi2dchar_137 | wifi2dchar_138 |
+| Tuber (male) | 63 | 49 | wifi2dchar_139 | wifi2dchar_140 |
+| Tuber (female) | 64 | 48 | wifi2dchar_141 | wifi2dchar_142 |
+| Elite Four Aaron | 65 | 134 | wifi2dchar_143 | wifi2dchar_144 |
+| Elite Four Bertha | 66 | 135 | wifi2dchar_145 | wifi2dchar_146 |
+| Elite Four Flint | 67 | 136 | wifi2dchar_147 | wifi2dchar_148 |
+| Elite Four Lucian | 68 | 137 | wifi2dchar_149 | wifi2dchar_150 |
+| Starly (Lake Verity) | 69 | 173 | wifi2dchar_151 | wifi2dchar_152 |
+| Snowpoint City NPC (male) | 70 | 64 | wifi2dchar_153 | wifi2dchar_154 |
+| Champion Cynthia | 71 | 138 | wifi2dchar_155 | wifi2dchar_156 |
+| Professor Rowan | 72 | 99 | wifi2dchar_157 | wifi2dchar_158 |
+| Handheld Gamer Boy | 73 | 194 | wifi2dchar_159 | wifi2dchar_160 |
+| Skitty | 74 | 79 | wifi2dchar_161 | wifi2dchar_162 |
+| Ice Rock | 75 | 191 | wifi2dchar_163 | wifi2dchar_164 |
+| Galactic Boss Cyrus | 76 | 120 | wifi2dchar_165 | wifi2dchar_166 |
+| Galactic Grunt (male) | 77 | 124 | wifi2dchar_167 | wifi2dchar_168 |
+| Galactic Grunt (female) | 78 | 125 | wifi2dchar_169 | wifi2dchar_170 |
+| Snowpoint City NPC (female) | 79 | 65 | wifi2dchar_171 | wifi2dchar_172 |
+| Galactic Commander Mars | 80 | 121 | wifi2dchar_173 | wifi2dchar_174 |
+| Galactic Commander Saturn | 81 | 122 | wifi2dchar_175 | wifi2dchar_176 |
+| Galactic Commander Jupiter | 82 | 123 | wifi2dchar_177 | wifi2dchar_178 |
+| Shroomish | 83 | 205 | wifi2dchar_179 | wifi2dchar_180 |
+| Psyduck | 84 | 74 | wifi2dchar_181 | wifi2dchar_182 |
+| Magikarp (drained Lake Valor) | 85 | 195 | wifi2dchar_183 | wifi2dchar_184 |
+| Leader Roark | 86 | 126 | wifi2dchar_185 | wifi2dchar_186 |
+| Leader Gardenia | 87 | 127 | wifi2dchar_187 | wifi2dchar_188 |
+| Leader Crasher Wake | 88 | 128 | wifi2dchar_189 | wifi2dchar_190 |
+| Leader Maylene | 89 | 129 | wifi2dchar_191 | wifi2dchar_192 |
+| Leader Fantina | 90 | 130 | wifi2dchar_193 | wifi2dchar_194 |
+| Leader Candice | 91 | 131 | wifi2dchar_195 | wifi2dchar_196 |
+| Leader Byron | 92 | 132 | wifi2dchar_197 | wifi2dchar_198 |
+| Leader Volkner | 93 | 133 | wifi2dchar_199 | wifi2dchar_200 |
+| Maid (Pokémon Mansion) | 94 | 175 | wifi2dchar_201 | wifi2dchar_202 |
+| Player's mother (D/P/Pt) | 95 | 140 | wifi2dchar_203 | wifi2dchar_204 |
+| Middle-aged Man (Mr. Backlot) | 96 | 82 | wifi2dchar_205 | wifi2dchar_206 |
+| Middle-aged Woman | 97 | 83 | wifi2dchar_207 | wifi2dchar_208 |
+| Leader Jasmine (D/P/Pt) | 98 | 167 | wifi2dchar_209 | wifi2dchar_210 |
+| Buneary | 99 | 206 | wifi2dchar_211 | wifi2dchar_212 |
+| Minun | 100 | 76 | wifi2dchar_213 | wifi2dchar_214 |
+| Moss Rock | 101 | 190 | wifi2dchar_215 | wifi2dchar_216 |
+| Old Man | 102 | 164 | wifi2dchar_217 | wifi2dchar_218 |
+| Expert (female) | 103 | 18 | wifi2dchar_219 | wifi2dchar_220 |
+| Old Woman (alternate) | 104 | 165 | wifi2dchar_221 | wifi2dchar_222 |
+| Professor Oak | 105 | 166 | wifi2dchar_223 | wifi2dchar_224 |
+| Pachirisu | 106 | 204 | wifi2dchar_225 | wifi2dchar_226 |
+| Nurse Joy | 107 | 26 | wifi2dchar_227 | wifi2dchar_228 |
+| Teala | 108 | 27 | wifi2dchar_229 | wifi2dchar_230 |
+| Receptionist (unused in Platinum's field graphics definitions) | 109 | 28 | wifi2dchar_231 | wifi2dchar_232 |
+| Clefairy | 110 | 72 | wifi2dchar_233 | wifi2dchar_234 |
+| Bollard | 111 | 192 | wifi2dchar_235 | wifi2dchar_236 |
+| Plusle | 112 | 75 | wifi2dchar_237 | wifi2dchar_238 |
+| Jigglypuff | 113 | 73 | wifi2dchar_239 | wifi2dchar_240 |
+| Barry (rival) | 114 | 148 | wifi2dchar_241 | wifi2dchar_242 |
+| Pushable Rock | 115 | 84 | wifi2dchar_243 | wifi2dchar_244 |
+| Shop Assistant (male) | 116 | 24 | wifi2dchar_245 | wifi2dchar_246 |
+| Shop Assistant (female) | 117 | 25 | wifi2dchar_247 | wifi2dchar_248 |
+| Skier (male) | 118 | 32 | wifi2dchar_249 | wifi2dchar_250 |
+| Skier (female) | 119 | 33 | wifi2dchar_251 | wifi2dchar_252 |
+| Uxie (static) | 120 | 151 | wifi2dchar_253 | wifi2dchar_254 |
+| Giratina (static) | 121 | 160 | wifi2dchar_255 | wifi2dchar_256 |
+| Heatran (static) | 122 | 161 | wifi2dchar_257 | wifi2dchar_258 |
+| Regigigas (static) | 123 | 184 | wifi2dchar_259 | wifi2dchar_260 |
+| Mesprit (static) | 124 | 152 | wifi2dchar_261 | wifi2dchar_262 |
+| Azelf (static) | 125 | 153 | wifi2dchar_263 | wifi2dchar_264 |
+| Dialga (static) | 126 | 154 | wifi2dchar_265 | wifi2dchar_266 |
+| Palkia (static) | 127 | 155 | wifi2dchar_267 | wifi2dchar_268 |
+| Arceus (static) | 128 | 156 | wifi2dchar_269 | wifi2dchar_270 |
+| Darkrai (static) | 129 | 157 | wifi2dchar_271 | wifi2dchar_272 |
+| Shaymin (static) | 130 | 158 | wifi2dchar_273 | wifi2dchar_274 |
+| Cresselia (static) | 131 | 159 | wifi2dchar_275 | wifi2dchar_276 |
+| Gym Guide | 132 | 168 | wifi2dchar_277 | wifi2dchar_278 |
+| Swimmer (male, in water) | 133 | 46 | wifi2dchar_279 | wifi2dchar_280 |
+| Swimmer (female, in water) | 134 | 47 | wifi2dchar_281 | wifi2dchar_282 |
+| Cuttable Tree | 135 | 86 | wifi2dchar_283 | wifi2dchar_284 |
+| Underground vent (Sinnoh) | 136 | 182 | wifi2dchar_285 | wifi2dchar_286 |
+| Machop (carrying rocks in Oreburgh City) | 137 | 208 | wifi2dchar_287 | wifi2dchar_288 |
+| Department Store Clerk (female, Veilstone City) | 138 | 163 | wifi2dchar_289 | wifi2dchar_290 |
+| Factory Head Thorton | 139 | 215 | wifi2dchar_291 | wifi2dchar_292 |
+| Hall Matron Argenta | 140 | 216 | wifi2dchar_293 | wifi2dchar_294 |
+| Castle Valet Darach | 141 | 217 | wifi2dchar_295 | wifi2dchar_296 |
+| Arcade Star Dahlia | 142 | 218 | wifi2dchar_297 | wifi2dchar_298 |
+| Lady Caitlin | 143 | 219 | wifi2dchar_299 | wifi2dchar_300 |
+| Battle Frontier Single Battle Attendant | 144 | 231 | wifi2dchar_301 | wifi2dchar_302 |
+| Battle Frontier Multi Battle Attendant | 145 | 232 | wifi2dchar_303 | wifi2dchar_304 |
+| Battle Frontier Booth Attendant | 146 | 233 | wifi2dchar_305 | wifi2dchar_306 |
+| Wi-Fi Plaza Attendant (male) | 147 | 234 | wifi2dchar_307 | wifi2dchar_308 |
+| Wi-Fi Plaza Attendant (female) | 148 | 235 | wifi2dchar_309 | wifi2dchar_310 |
+| Lucas (D/P) | 149 | 252 | wifi2dchar_311 | wifi2dchar_312 |
+| Dawn (D/P) | 150 | 253 | wifi2dchar_313 | wifi2dchar_314 |
+
+</FilterableSortableTable>
 
 </details>
 

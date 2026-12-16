@@ -401,7 +401,9 @@ Each row in these tables contains four bytes (two times two byte values). There 
 
 When relocating a table, update both pointers to its new RAM address and that address + 2. When expanding the class-to-Frontier-OW table, also update the count in `cmp r2, #63` (`3F 2A`; this instruction supports counts up to 255). The game only allows for graphics indices **0–152** (Overlay 42 table), even if you add files to the archive.
 
-Overlay 42 has 81 distinct mappings followed by 72 zero-filled rows. For example, writing `58 01 39 00` at `0x2C84` maps Frontier OW 344 to index 57 (palette 127, image 128). To use it for Black Belt, write `58 01` at `0x117B6` in overlay 80.
+Overlay 42 has 81 distinct mappings followed by 72 zero-filled rows. The [72 unmapped graphics sets](/docs/generation-iv/resources/sprite_locations/hgss-sprite_locations#other-overworld-sprites) inherited from Platinum are candidates for replacement when adding Frontier OWs. No other HGSS uses have been identified for these sets, but some features read the archive directly.
+
+For example, write `58 01 39 00` at `0x2C84` in overlay 42 to map Frontier OW 344 to index 57 (Torchic, palette 127, image 128). To use it for Black Belt, write `58 01` at `0x117B6` in overlay 80.
 
 The near-duplicate ARM9 table serves field command 412, operation 41. Vanilla HGSS field scripts do not call this operation. Editing the ARM9 table leaves the Frontier mapping unchanged. The ARM9 duplicate *may* be leftover Diamond/Pearl-era Battle Tower infrastructure; but this is not proven.
 
