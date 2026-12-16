@@ -3,10 +3,10 @@ title: An Introduction to Assembly and Code Injection in HGSS
 tags:
   - Guide (HeartGold)
   - Guide (SoulSilver)
-draft: true
 ---
 
 # An Introduction to Assembly and Code Injection in HGSS
+> Author(s): [MrHam88](https://github.com/DevHam88)  
 
 This guide will teach you how to find the code behind a game mechanic, read the relevant Thumb assembly and change how the game behaves. You’ll start by replacing one instruction, then learn how to redirect the game to a routine of your own. We’ll use familiar DSPRE field scripts to help explain what the processor is doing along the way.
 
@@ -527,8 +527,6 @@ Make ordinary calls from outside the house unless specified. Save before each ma
 | Call again after accepting or declining | Normal location and savings conversation |
 
 Repeat the early calls with both player genders. Save, restart and call again. Check that speaking to Mom after getting the starter doesn’t replay the dialogue announcing that you received the Pokégear.
-
-{/* Screenshots: the two calls from the same spot before and after choosing the starter. */}
 
 ### If something goes wrong
 
