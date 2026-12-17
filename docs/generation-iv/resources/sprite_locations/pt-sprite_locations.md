@@ -102,7 +102,7 @@ This page provides the locations of various sprites and models in Pokémon Plati
 | Sprite | Palette (RLCN) | Image (RGCN) | Cell (RECN) | Animation (RNAN) | Ciphered Image (RGCN) | Screen (RCSN) | 3D Model (NSBMD) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Giratina Model | --- | --- | --- | --- | --- | --- | titledemo_1 |
-| Developed by Gamefreak (Giratina Model Screen) | titledemo_4 | titledemo_5 | --- | --- | --- | titledemo_3 | --- |
+| Developed by Game Freak (Giratina Model Screen) | titledemo_4 | titledemo_5 | --- | --- | --- | titledemo_3 | --- |
 | Platinum Game Logo (Japanese) | titledemo_8 | titledemo_9 | --- | --- | --- | titledemo_10 | --- |
 | Platinum Game Logo | titledemo_11 | titledemo_12 | --- | --- | --- | titledemo_22 | --- |
 | Copyright Details | titledemo_14 | titledemo_15<sup>[1]</sup> | --- | --- | --- | titledemo_13 | --- |

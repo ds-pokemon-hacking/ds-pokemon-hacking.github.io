@@ -52,7 +52,7 @@ This page provides the locations of various sprites and models in Pokémon Diamo
 | Lucas, Dawn, & Piplup Background | op_demo_31 | op_demo_28 | --- | --- | --- | op_demo_26 | --- |
 | Dawn & Barry Background | op_demo_32 | op_demo_28 | --- | --- | --- | op_demo_26 | --- |
 | Mt. Coronet Cloud Background (Bottom Screen) | op_demo_53 | op_demo_54 | --- | --- | --- | op_demo_59 | --- |
-| Mt. Coronet Cloud Background (Top Screen)  op_demo_53 | op_demo_55 | --- | --- | --- | op_demo_60 | --- |
+| Mt. Coronet Cloud Background (Top Screen) | op_demo_53 | op_demo_55 | --- | --- | --- | op_demo_60 | --- |
 | Mt. Coronet Mountain | op_demo_53 | op_demo_56 | --- | --- | --- | Presumably op_demo_61 | --- |
 | Mt. Coronet Ground | op_demo_53 | op_demo_57 | --- | --- | --- | Presumably op_demo_62 | --- |
 | Mt. Coronet Lightning | op_demo_53 | op_demo_58 | --- | --- | --- | op_demo_63 | --- |
@@ -77,7 +77,7 @@ This page provides the locations of various sprites and models in Pokémon Diamo
 | Pearl Game Logo Background | titledemo_10 | titledemo_7 | --- | --- | --- | titledemo_8 | --- |
 | Dialga Model Background | titledemo_13 | titledemo_11 | --- | --- | --- | titledemo_12 | --- |
 | Palkia Model Background | titledemo_14 | titledemo_11 | --- | --- | --- | titledemo_12 | --- |
-| Copyright 2007 Game Freak | titledemo_16 | titledemo_15 | --- | --- | --- | titledemo_17 | --- |
+| Copyright 2007 Game Freak (Dialga/Palkia Model Screen) | titledemo_16 | titledemo_15 | --- | --- | --- | titledemo_17 | --- |
 
 </details>
 
