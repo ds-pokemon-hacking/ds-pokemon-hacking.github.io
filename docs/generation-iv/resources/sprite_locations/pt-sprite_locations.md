@@ -17,8 +17,104 @@ This page provides the locations of various sprites and models in Pokémon Plati
 ### Opening Graphics
 **Location**: `demo/title/op_demo`
 
+<details>
+<summary>Click to view details</summary>
+
+| Sprite | Palette (RLCN) | Image (RGCN) | Cell (RECN) | Animation (RNAN) | Ciphered Image (RGCN) | Screen (RCSN) | 3D Model (NSBMD) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Copyright Details<sup>[10]</sup> (Unused, early D/P version?) | op_demo_0 | op_demo_1 | op_demo_2 | --- | --- | --- | --- |
+| ESRB Notice | op_demo_115 | op_demo_114 | --- | --- | --- | op_demo_113 | --- |
+| Twinkles, Gold | op_demo_3 | op_demo_4 | op_demo_5 | op_demo_6 | --- | --- | --- |
+| Game Freak Presents Logo | op_demo_15 | op_demo_16<sup>[1]</sup> | --- | --- | --- | op_demo_17 | --- |
+| Game Freak Presents Text | op_demo_15 | op_demo_16<sup>[1]</sup> | --- | --- | --- | op_demo_18 | --- |
+| Copyright Details & Game Freak Presents Background | op_demo_15 | op_demo_16<sup>[1]</sup> | --- | --- | --- | op_demo_19 | --- |
+| Platinum Game Logo (Japanese) | op_demo_7 | op_demo_8 | --- | --- | --- | op_demo_9 | --- |
+| Pokemon Logo, Grey (Japanese) | op_demo_10 | op_demo_11 | --- | --- | --- | op_demo_12 | --- |
+| Pokemon Logo, Grey | op_demo_13 | op_demo_14 | --- | --- | --- | op_demo_12 | --- |
+| Pokemon Logo, Grey Outline/Stencil | op_demo_96 | op_demo_95 | --- | --- | --- | op_demo_12 | --- |
+| Twinkles, Grey | op_demo_21 | op_demo_23 | op_demo_25 | op_demo_27 | --- | --- | --- |
+| Route 204 South Model | --- | --- | --- | --- | --- | --- | op_demo_100 |
+| Route 204 North Model | --- | --- | --- | --- | --- | --- | op_demo_101 |
+| Route 204 3D Models Textures | --- | --- | --- | --- | --- | --- | op_demo_102.BTX |
+| Eterna Forest Model 1 | --- | --- | --- | --- | --- | --- | op_demo_103 |
+| Eterna Forest Model 2 | --- | --- | --- | --- | --- | --- | op_demo_104 |
+| Eterna Forest Model 3 | --- | --- | --- | --- | --- | --- | op_demo_105 |
+| Eterna Forest Model 4 | --- | --- | --- | --- | --- | --- | op_demo_106 |
+| Eterna Forest Model 5 | --- | --- | --- | --- | --- | --- | op_demo_107 |
+| Eterna Forest Model 6 | --- | --- | --- | --- | --- | --- | op_demo_108 |
+| Eterna Forest 3D Models Textures | --- | --- | --- | --- | --- | --- | op_demo_109.BTX |
+| Eterna City Model (Top Left Part) | --- | --- | --- | --- | --- | --- | op_demo_110 |
+| Eterna City Model (Top Right Part) | --- | --- | --- | --- | --- | --- | op_demo_111 |
+| Eterna City 3D Models Textures | --- | --- | --- | --- | --- | --- | op_demo_112.BTX |
+| Looker Sprite | op_demo_90 | op_demo_87 | op_demo_89 | op_demo_88 | --- | --- | --- |
+| Charon Sprite | op_demo_94 | op_demo_91 | op_demo_93 | op_demo_92 | --- | --- | --- |
+| Lucas Running Sprite | op_demo_49 | op_demo_46 | op_demo_48 | op_demo_47 | --- | --- | --- |
+| Dawn Running Sprite | op_demo_53 | op_demo_50 | op_demo_51 | op_demo_52 | --- | --- | --- |
+| Lucas Throwing Back Sprite & Lucas Running Background Buildings | op_demo_61 | op_demo_58<sup>[2]</sup> | --- | --- | --- | op_demo_62 | --- |
+| Lucas Throwing Hand & Lucas Running Background Trees | op_demo_61 | op_demo_59<sup>[2]</sup> | --- | --- | --- | op_demo_63 | --- |
+| Lucas Running Background Sky & Lucas Throwing Background | op_demo_61 | op_demo_60<sup>[3]</sup> | --- | --- | --- | op_demo_64 | --- |
+| Dawn Throwing Back Sprite & Dawn Running Background Buildings | op_demo_68 | op_demo_65<sup>[4]</sup> | --- | --- | --- | op_demo_69 | --- |
+| Dawn Throwing Hand & Dawn Running Background Trees | op_demo_68 | op_demo_66<sup>[4]</sup> | --- | --- | --- | op_demo_70 | --- |
+| Dawn Running Background Sky & Dawn Throwing Background | op_demo_68 | op_demo_67<sup>[5]</sup> | --- | --- | --- | op_demo_71 | --- |
+| Thrown Poke Ball Sprite | op_demo_86 | op_demo_83 | op_demo_85 | op_demo_84 | --- | --- | --- |
+| Starter Showcase Background, Grass  | op_demo_57 (1st palette) | op_demo_54 | op_demo_55 | op_demo_56 | --- | --- | --- |
+| Starter Showcase Background, Fire  | op_demo_57 (2nd palette)  | op_demo_54 | op_demo_55 | op_demo_56 | --- | --- | --- |
+| Starter Showcase Background, Water  | op_demo_57 (3rd palette)  | op_demo_54 | op_demo_55 | op_demo_56 | --- | --- | --- |
+| Torterra & Infernape | op_demo_72 | op_demo_73<sup>[6]</sup> | --- | --- | --- | op_demo_76 | --- |
+| Grotle & Prinplup | op_demo_72 | op_demo_74<sup>[7]</sup> | --- | --- | --- | op_demo_77 | --- |
+| Piplup & Chimchar | op_demo_72 | op_demo_75<sup>[8]</sup> | --- | --- | --- | op_demo_78 | --- |
+| Starter Showcase Lightning Bolt (Upper Screen) | op_demo_72 | op_demo_79<sup>[9]</sup> | --- | --- | --- | op_demo_80 | --- |
+| Starter Showcase Lightning Bolt (Lower Screen) | op_demo_72 | op_demo_81<sup>[9]</sup> | --- | --- | --- | op_demo_82 | --- |
+| Cyrus | op_demo_99 | op_demo_98 | --- | --- | --- | op_demo_97 | --- |
+| Floaroma Town Model (Unused) | --- | --- | --- | --- | --- | --- | op_demo_39 |
+| Route 204 North Model (Unused) | --- | --- | --- | --- | --- | --- | op_demo_40 |
+| Route 205 South Model (Unused, Lower Part) | --- | --- | --- | --- | --- | --- | op_demo_41 |
+| Route 205 South Model (Unused, Middle Part) | --- | --- | --- | --- | --- | --- | op_demo_42 |
+| Route 205 South Model (Unused, Upper Part) | --- | --- | --- | --- | --- | --- | op_demo_43 |
+| Eterna Forest Shortcut Model (Unused, Left Part) | --- | --- | --- | --- | --- | --- | op_demo_44 |
+| Route 204, 205, Floaroma Town, Eterna Forest Shortcut 3D Models Textures | --- | --- | --- | --- | --- | --- | op_demo_45.BTX |
+| Starly Flying Sprite (Unused) | op_demo_20 | op_demo_22 | op_demo_24 | op_demo_26 | --- | --- | --- |
+| Mt. Coronet Cloud Background (Bottom Screen, D/P) | op_demo_28 | op_demo_29 | --- | --- | --- | op_demo_34 | --- |
+| Mt. Coronet Cloud Background (Top Screen D/P)  op_demo_28 | op_demo_30 | --- | --- | --- | op_demo_35 | --- |
+| Mt. Coronet Mountain (D/P) | op_demo_28 | op_demo_31 | --- | --- | --- | Presumably op_demo_36 | --- |
+| Mt. Coronet Ground (D/P) | op_demo_28 | op_demo_32 | --- | --- | --- | Presumably op_demo_37 | --- |
+| Mt. Coronet Lightning (D/P) | op_demo_28 | op_demo_33 | --- | --- | --- | op_demo_38 | --- |
+
+<sup>[1]</sup> Uses the second palette (i.e. `Num palette 1 of 15`) of `op_demo_15.RLCN`. <br/> 
+<sup>[2]</sup> Lucas sprite uses the first palette, buildings/trees uses the fourth palette of `op_demo_61.RLCN`. <br/> 
+<sup>[3]</sup> Background sky uses the fifth palette, throwing background uses the second palette of `op_demo_61.RLCN`. <br/> 
+<sup>[4]</sup> Dawn sprite uses the first palette, buildings/trees uses the third palette of `op_demo_68.RLCN`. <br/> 
+<sup>[5]</sup> Background sky uses the fourth palette, throwing background uses the second palette of `op_demo_68.RLCN`. <br/> 
+<sup>[6]</sup> Infernape uses the first palette, Torterra uses the fourth palette of `op_demo_72.RLCN`. <br/> 
+<sup>[7]</sup> Grotle uses the second palette, Prinplup uses the fifth palette of `op_demo_72.RLCN`. <br/> 
+<sup>[8]</sup> Piplup uses the third palette, Chimchar uses the sixth palette of `op_demo_72.RLCN`. <br/> 
+<sup>[9]</sup> Uses the seventh palette of  of `op_demo_72.RLCN`. <br/> 
+<sup>[10]</sup> Platinum's Copyright Details graphics are found in `demo/title/titledemo` instead. <br/> 
+
+</details>
+
 ### Title Screen Graphics
 **Location**: `demo/title/titledemo`
+
+<details>
+<summary>Click to view details</summary>
+
+| Sprite | Palette (RLCN) | Image (RGCN) | Cell (RECN) | Animation (RNAN) | Ciphered Image (RGCN) | Screen (RCSN) | 3D Model (NSBMD) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Giratina Model | --- | --- | --- | --- | --- | --- | titledemo_1 |
+| Developed by Game Freak (Giratina Model Screen) | titledemo_4 | titledemo_5 | --- | --- | --- | titledemo_3 | --- |
+| Platinum Game Logo (Japanese) | titledemo_8 | titledemo_9 | --- | --- | --- | titledemo_10 | --- |
+| Platinum Game Logo | titledemo_11 | titledemo_12 | --- | --- | --- | titledemo_22 | --- |
+| Copyright Details | titledemo_14 | titledemo_15<sup>[1]</sup> | --- | --- | --- | titledemo_13 | --- |
+| Opening Graphics Spear Pillar Ground Portal | --- | --- | --- | --- | --- | --- | titledemo_16 |
+| Opening Graphics Giratina Eyes | --- | --- | --- | --- | --- | --- | titledemo_19 |
+| Platinum Game Logo Background Tearing | titledemo_7 | titledemo_23 | --- | --- | --- | titledemo_24 | --- |
+| Platinum Game Logo Background Gradient | titledemo_7 | titledemo_23 | --- | --- | --- | titledemo_25 | --- |
+| Giratina Model Background | titledemo_6 | titledemo_26 | --- | --- | --- | titledemo_27 | --- |
+
+<sup>[1]</sup> Uses the second palette (i.e. `Num palette 1 of 15`) of `titledemo_14.RLCN`. <br/> 
+
+</details>
 
 ### New Game (Professor Intro)
 **Location**: `demo/intro/intro`

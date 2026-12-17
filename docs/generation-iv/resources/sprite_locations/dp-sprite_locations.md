@@ -18,8 +18,68 @@ This page provides the locations of various sprites and models in Pokémon Diamo
 ### Opening Graphics
 **Location**: `demo/title/op_demo`
 
+<details>
+<summary>Click to view details</summary>
+
+| Sprite | Palette (RLCN) | Image (RGCN) | Cell (RECN) | Animation (RNAN) | Ciphered Image (RGCN) | Screen (RCSN) | 3D Model (NSBMD) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Copyright Details | op_demo_0 | op_demo_1 | --- | --- | --- | op_demo_2 | --- |
+| ESRB Notice | op_demo_71 | op_demo_72 | --- | --- | --- | op_demo_73 | --- |
+| Twinkles, Gold | op_demo_3 | op_demo_4 | op_demo_5 | op_demo_6 | --- | --- | --- |
+| Game Freak Presents Logo | op_demo_18 | op_demo_19<sup>[1]</sup> | --- | --- | --- | op_demo_20 | --- |
+| Game Freak Presents Text | op_demo_18 | op_demo_19<sup>[1]</sup> | --- | --- | --- | op_demo_21 | --- |
+| Copyright Details & Game Freak Presents Background | op_demo_18 | op_demo_19<sup>[1]</sup> | --- | --- | --- | op_demo_22 | --- |
+| Pokemon Logo, Grey (Unused?) | op_demo_13 | op_demo_14 | --- | --- | --- | op_demo_15 | --- |
+| Pokemon Logo, Grey (Both) | op_demo_16 | op_demo_17 | --- | --- | --- | op_demo_15 | --- |
+| Twinkles, Grey | op_demo_37 | op_demo_42 | op_demo_47 | op_demo_52 | --- | --- | --- |
+| Pokemon Logo, Colored (Pearl) | op_demo_7 | op_demo_8 | --- | --- | --- | op_demo_9 | --- |
+| Pokemon Logo, Colored (Diamond) | op_demo_10 | op_demo_11 | --- | --- | --- | op_demo_12 | --- |
+| Route 204 North Model | --- | --- | --- | --- | --- | --- | op_demo_65 |
+| Floaroma Town Model | --- | --- | --- | --- | --- | --- | op_demo_64 |
+| Starly Flying Sprite | op_demo_36 | op_demo_41 | op_demo_46 | op_demo_51 | --- | --- | --- |
+| Route 205 South Model (Lower Part) | --- | --- | --- | --- | --- | --- | op_demo_66 |
+| Route 205 South Model (Middle Part) | --- | --- | --- | --- | --- | --- | op_demo_67 |
+| Route 205 South Model (Upper Part) | --- | --- | --- | --- | --- | --- | op_demo_68 |
+| Eterna Forest Shortcut Model (Left Part) | --- | --- | --- | --- | --- | --- | op_demo_69 |
+| 3D Models Textures | --- | --- | --- | --- | --- | --- | op_demo_70.BTX |
+| Lucas Walking Sprite | op_demo_33 | op_demo_38 | op_demo_43 | op_demo_48 | --- | --- | --- |
+| Dawn Walking Sprite | op_demo_34 | op_demo_39 | op_demo_44 | op_demo_49 | --- | --- | --- |
+| Barry Back Sprite | op_demo_35 | op_demo_40 | op_demo_45 | op_demo_50 | --- | --- | --- |
+| Cloud Background | op_demo_29 | op_demo_27 | --- | --- | --- | op_demo_24 | --- |
+| Town Background | op_demo_29 | op_demo_27 | --- | --- | --- | op_demo_25 | --- |
+| Lucas & Turtwig Background | op_demo_29 | op_demo_28 | --- | --- | --- | op_demo_26 | --- |
+| Dawn & Chimchar Background | op_demo_30 | op_demo_28 | --- | --- | --- | op_demo_26 | --- |
+| Lucas, Dawn, & Piplup Background | op_demo_31 | op_demo_28 | --- | --- | --- | op_demo_26 | --- |
+| Dawn & Barry Background | op_demo_32 | op_demo_28 | --- | --- | --- | op_demo_26 | --- |
+| Mt. Coronet Cloud Background (Bottom Screen) | op_demo_53 | op_demo_54 | --- | --- | --- | op_demo_59 | --- |
+| Mt. Coronet Cloud Background (Top Screen) | op_demo_53 | op_demo_55 | --- | --- | --- | op_demo_60 | --- |
+| Mt. Coronet Mountain | op_demo_53 | op_demo_56 | --- | --- | --- | Presumably op_demo_61 | --- |
+| Mt. Coronet Ground | op_demo_53 | op_demo_57 | --- | --- | --- | Presumably op_demo_62 | --- |
+| Mt. Coronet Lightning | op_demo_53 | op_demo_58 | --- | --- | --- | op_demo_63 | --- |
+
+<sup>[1]</sup> Uses the second palette (i.e. `Num palette 1 of 15`) of `op_demo_18.RLCN`. <br/> 
+
+</details>
+
 ### Title Screen Graphics
 **Location**: `demo/title/titledemo`
+
+<details>
+<summary>Click to view details</summary>
+
+| Sprite | Palette (RLCN) | Image (RGCN) | Cell (RECN) | Animation (RNAN) | Ciphered Image (RGCN) | Screen (RCSN) | 3D Model (NSBMD) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Diamond Game Logo | titledemo_2 | titledemo_1 | --- | --- | --- | titledemo_0 | --- |
+| Pearl Game Logo | titledemo_4 | titledemo_3 | --- | --- | --- | titledemo_0 | --- |
+| Palkia Model | --- | --- | --- | --- | --- | --- | titledemo_5 |
+| Dialga Model | --- | --- | --- | --- | --- | --- | titledemo_6 |
+| Diamond Game Logo Background | titledemo_9 | titledemo_7 | --- | --- | --- | titledemo_8 | --- |
+| Pearl Game Logo Background | titledemo_10 | titledemo_7 | --- | --- | --- | titledemo_8 | --- |
+| Dialga Model Background | titledemo_13 | titledemo_11 | --- | --- | --- | titledemo_12 | --- |
+| Palkia Model Background | titledemo_14 | titledemo_11 | --- | --- | --- | titledemo_12 | --- |
+| Copyright 2007 Game Freak (Dialga/Palkia Model Screen) | titledemo_16 | titledemo_15 | --- | --- | --- | titledemo_17 | --- |
+
+</details>
 
 ### New Game (Professor Intro)
 **Location**: `demo/intro/intro`

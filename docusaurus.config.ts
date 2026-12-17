@@ -84,6 +84,10 @@ const config: Config = {
             from: ['/docs/generation-iv/resources/common_scripts/pt-common_scripts/'],
             to: '/docs/generation-iv/resources/global_scripts/pt-global_scripts/',
           },
+          {
+            from: ['/docs/generation-iv/resources/hgss-file_structure/'],
+            to: '/docs/generation-iv/resources/file_structure/',
+          },
         ],
       },
     ],
@@ -170,6 +174,11 @@ const config: Config = {
       theme: prismThemes.github,
       darkTheme: prismThemes.dracula,
       additionalLanguages: ['diff', 'json'],
+    },
+    docs: {
+      sidebar: {
+        hideable: true,
+      },
     },
   } satisfies Preset.ThemeConfig,
 };
