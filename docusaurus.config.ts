@@ -175,6 +175,11 @@ const config: Config = {
       darkTheme: prismThemes.dracula,
       additionalLanguages: ['diff', 'json'],
     },
+    docs: {
+      sidebar: {
+        hideable: true,
+      },
+    },
   } satisfies Preset.ThemeConfig,
 };
 
