@@ -723,7 +723,7 @@ Standard overworld sprites use an NSBTX for textures and palettes, an NSBMD mode
 
 For example, Cheryl's overworld ID `141` uses `1_62`, member `62` of `/a/0/8/1`.
 
-Each row lists one graphics file and the overworld IDs that use it. Trainer class IDs are listed separately for the Battle Frontier and eyes-met trainer objects in map event files.
+[Battle Frontier opponents](#other-overworld-sprites) use separate overworld definitions and graphics, even when their IDs match field overworld IDs.
 
 The Frontier column lists explicit entries in overlay 80's class-to-OW table (`0x11748` / RAM `0x0223B628`, HeartGold US, decompressed), including classes not used by vanilla Frontier trainers. Missing classes fall back to **OW 3**. Scientists (class 41) fall back because the table contains Super Nerd (class 78) instead. See [Frontier mappings and the Scientist correction](/docs/generation-iv/guides/overworld_sprites#battle-frontier-trainer-overworlds).
 
@@ -732,260 +732,260 @@ The Frontier column lists explicit entries in overlay 80's class-to-OW table (`0
 
 <FilterableSortableTable>
 
-| Sprite | Graphics (NSBTX) | Overworld IDs | Frontier trainer class | Eyes-met trainer class |
-| --- | --- | --- | --- | --- |
-| Ace Trainer (female, also Double Team) | 1_125 | 327 | - | 25, 121 |
-| Ace Trainer (male, also Double Team) | 1_122 | 324 | - | 24, 121 |
-| Ace Trainer Snowy (female) | 1_15 | 69 | 54 | - |
-| Ace Trainer Snowy (male) | 1_11 | 68 | 53 | - |
-| Apricorn (Black) | 1_260 | 276 | - | - |
-| Apricorn (Blue) | 1_259 | 272 | - | - |
-| Apricorn (Green) | 1_261 | 273 | - | - |
-| Apricorn (Pink) | 1_264 | 274 | - | - |
-| Apricorn (Red) | 1_262 | 270 | - | - |
-| Apricorn (White) | 1_263 | 275 | - | - |
-| Apricorn (Yellow) | 1_265 | 271 | - | - |
-| Apricorn tree (Black) | 1_253 | 269 | - | - |
-| Apricorn tree (Blue) | 1_252 | 265 | - | - |
-| Apricorn tree (empty) | 1_251 | 262 | - | - |
-| Apricorn tree (Green) | 1_254 | 266 | - | - |
-| Apricorn tree (Pink) | 1_257 | 267 | - | - |
-| Apricorn tree (Red) | 1_255 | 263 | - | - |
-| Apricorn tree (White) | 1_256 | 268 | - | - |
-| Apricorn tree (Yellow) | 1_258 | 264 | - | - |
-| Arcade Star Dahlia | 1_106 | 280 | - | - |
-| Artist (male) | 1_45 | 44 | 15 | - |
-| Baby Boy | 1_113 | 315 | - | - |
-| Baby Girl | 1_1 | 2 | 45 | - |
-| Battle Frontier Assistant (female) | 1_109 | 283 | - | - |
-| Battle Frontier Assistant (male) | 1_108 | 282 | - | - |
-| Battle Frontier Receptionist (female) | 1_110 | 284 | - | - |
-| Battle Girl | 1_6 | 7 | 10 | - |
-| Beauty | 1_13 | 13 | 36 | - |
-| Beauty (also Young Couple) | 1_124 | 326 | - | 36, 122 |
-| Biker (male) | 1_179 | 229 | - | 65 |
-| Bill | 1_181 | 235 | - | - |
-| Black Belt | 1_48 | 51 | 14 | - |
-| Black Belt | 1_140 | 344 | - | 14 |
-| Boarder (male) | 1_177 | 225 | - | 115 |
-| Breakable Rock | 1_92 | 85 | - | - |
-| Bronze Trophy | 1_231 | 379 | - | - |
-| Buck | 1_64 | 143 | 92 | - |
-| Bug Catcher | 1_4 | 5 | 6 | - |
-| Bug Catcher | 1_116 | 318 | - | 6 |
-| Burglar | 1_171 | 218 | - | 63 |
-| Cameraman | 1_32 | 23 | 83 | - |
-| Camper | 1_141 | 345 | - | 4 |
-| Camper (male) | 1_49 | 52 | 4 | - |
-| Castle Valet Darach | 1_105 | 279 | - | - |
-| Champion Cynthia | 1_60 | 422 | - | - |
-| Champion Lance | 1_158 | 364 | - | - |
-| Champion Steven Stone | 1_59 | 421 | - | - |
-| Cheryl | 1_62 | 141 | 90 | - |
-| Clefairy Doll | 1_242 | 234 | - | - |
-| Clown | 1_44 | 43 | 58 | - |
-| Collector (male) | 1_34 | 19 | 37 | - |
-| Cowgirl | 1_43 | 42 | 18 | - |
-| Cuttable Tree | 1_93 | 86 | - | - |
-| Cyclist (female) | 1_21 | 39 | 13 | - |
-| Cyclist (male) | 1_20 | 38 | 12 | - |
-| Daisy Oak | 1_191 | 392 | - | - |
-| Dawn | 1_86 | 197 | - | - |
-| Dawn (D/P) | 1_214 | 239 | - | - |
-| Dawn (HM Summon) | 1_76 | 177 | - | - |
-| Dawn (Pt) | 1_247 | 296 | - | - |
-| Dawn Watering Can/Sprayduck | 1_78 | 181 | - | - |
-| Deliveryman (Green) | 1_56 | 193 | - | - |
-| Deliveryman (Orange) | 1_250 | 299 | - | - |
-| Deliveryman (Red) | 1_193 | 394 | - | - |
-| Department Store Clerk (female) | 1_212 | 427 | - | - |
-| DJ Mary (Goldenrod Radio Tower) | 1_190 | 389 | - | - |
-| Elder Li | 1_227 | 387 | - | - |
-| Elite Four Bruno | 1_156 | 362 | - | - |
-| Elite Four Karen | 1_157 | 363 | - | - |
-| Elite Four Koga | 1_155 | 361 | - | - |
-| Elite Four Will | 1_154 | 360 | - | - |
-| Ethan (Bike) | 1_71 | 21 | - | - |
-| Ethan (Contest Uniform) | 1_99 | 407 | - | - |
-| Ethan (Fishing) | 1_79 | 188 | - | - |
-| Ethan (Heal) | 1_89 | 200 | - | - |
-| Ethan (Ladder) | 1_81 | 248 | - | - |
-| Ethan (Save) | 1_87 | 198 | - | - |
-| Ethan (Shake Apricorn) | 1_207 | 423 | - | - |
-| Ethan (Statue) / Male Player Statue (Pokéathlon Dome) | 1_232 | 403 | - | - |
-| Ethan (Surf) | 1_73 | 178 | - | - |
-| Ethan (Team Rocket Heal) | 1_97 | 260 | - | - |
-| Ethan (Team Rocket Uniform Saving) | 1_248 | 297 | - | - |
-| Ethan (Team Rocket Uniform) | 1_95 | 258 | - | - |
-| Ethan (Walking / Running) | 1_69 | 0 | - | - |
-| Eusine | 1_187 | 382 | - | - |
-| Factory Head Thorton | 1_103 | 277 | - | - |
-| Firebreather | 1_178 | 227 | - | 64 |
-| Fisherman | 1_51 | 54 | 11 | - |
-| Fisherman | 1_143 | 347 | - | 11 |
-| Gentleman | 1_39 | 36 | 34 | - |
-| Gentleman | 1_137 | 341 | - | 34 |
-| Girl | 1_119 | 321 | - | - |
-| Girl (Pigtails) | 1_118 | 320 | - | - |
-| Gold Trophy | 1_229 | 350 | - | - |
-| Golden Clothes | 1_234 | 399 | - | - |
-| Golden Flag | 1_235 | 400 | - | - |
-| Golden PokéGear | 1_236 | 401 | - | - |
-| Golden Running Shoes | 1_237 | 398 | - | - |
-| Guitarist | 1_9 | 10 | 52 | - |
-| Guitarist / Bird Keeper (also Young Couple) | 1_121 | 323 | - | 52, 69, 122 |
-| Gym Guide | 1_57 | 168 | - | - |
-| Hall Matron Argenta | 1_104 | 278 | - | - |
-| Handheld Gamer Boy | 1_161 | 367 | - | - |
-| Hazard Barrier | 1_243 | 349 | - | - |
-| Hiker | 1_35 | 20 | 9 | - |
-| Hiker | 1_131 | 333 | - | 9 |
-| Ice Block | 1_195 | 406 | - | - |
-| Idol (female) | 1_38 | 35 | 85 | - |
-| Jogger (male) | 1_46 | 45 | 19 | - |
-| Juggler | 1_185 | 378 | - | 31 |
-| Kimono Girl | 1_180 | 232 | - | - |
-| Kurt | 1_223 | 233 | - | - |
-| Lady Caitlin | 1_107 | 281 | - | - |
-| Large Man (Move Reminder) | 1_130 | 332 | - | - |
-| Lass | 1_5 | 6 | 3 | - |
-| Lass | 1_117 | 319 | - | 3 |
-| Leader Blaine | 1_168 | 374 | - | - |
-| Leader Blue | 1_169 | 375 | - | - |
-| Leader Brock | 1_167 | 373 | - | - |
-| Leader Bugsy | 1_147 | 353 | - | - |
-| Leader Byron | 1_221 | 132 | - | - |
-| Leader Candice | 1_220 | 131 | - | - |
-| Leader Chuck | 1_150 | 356 | - | - |
-| Leader Clair | 1_153 | 359 | - | - |
-| Leader Crasher Wake | 1_217 | 128 | - | - |
-| Leader Erika | 1_165 | 371 | - | - |
-| Leader Falkner | 1_146 | 352 | - | - |
-| Leader Fantina | 1_219 | 130 | - | - |
-| Leader Gardenia | 1_216 | 127 | - | - |
-| Leader Janine | 1_166 | 372 | - | - |
-| Leader Jasmine | 1_151 | 357 | - | - |
-| Leader Lt. Surge | 1_162 | 368 | - | - |
-| Leader Maylene | 1_218 | 129 | - | - |
-| Leader Misty | 1_164 | 370 | - | - |
-| Leader Morty | 1_149 | 355 | - | - |
-| Leader Pryce | 1_152 | 358 | - | - |
-| Leader Roark | 1_215 | 126 | - | - |
-| Leader Sabrina | 1_163 | 369 | - | - |
-| Leader Volkner | 1_222 | 133 | - | - |
-| Leader Whitney | 1_148 | 354 | - | - |
-| Lucas | 1_85 | 196 | - | - |
-| Lucas (D/P) | 1_213 | 238 | - | - |
-| Lucas (HM Summon) | 1_75 | 176 | - | - |
-| Lucas (Pt) | 1_246 | 295 | - | - |
-| Lucas Watering Can/Sprayduck | 1_77 | 180 | - | - |
-| Lyra (Bike) | 1_72 | 98 | - | - |
-| Lyra (Contest Uniform) | 1_100 | 408 | - | - |
-| Lyra (Fishing) | 1_80 | 189 | - | - |
-| Lyra (Heal) | 1_90 | 201 | - | - |
-| Lyra (Ladder) | 1_82 | 249 | - | - |
-| Lyra (Save) | 1_88 | 199 | - | - |
-| Lyra (Shake Apricorn) | 1_208 | 424 | - | - |
-| Lyra (Statue) / Female Player Statue (Pokéathlon Dome) | 1_233 | 404 | - | - |
-| Lyra (Surf) | 1_74 | 179 | - | - |
-| Lyra (Team Rocket Heal) | 1_98 | 261 | - | - |
-| Lyra (Team Rocket Uniform Saving) | 1_249 | 298 | - | - |
-| Lyra (Team Rocket Uniform) | 1_96 | 259 | - | - |
-| Lyra (Walking / Running) | 1_70 | 97 | - | - |
-| Magnus (Pokéathlon Owner) | 1_188 | 383 | - | - |
-| Maid | 1_55 | 175 | - | - |
-| Man | 1_120 | 322 | - | - |
-| Marley | 1_66 | 145 | 94 | - |
-| Medal (Solidarity Room) | 1_241 | 396 | - | - |
-| Medium (Candles extinguished) | 1_84 | 250 | - | - |
-| Medium (Candles lit) | 1_83 | 219 | - | 82 |
-| Mira | 1_65 | 144 | 93 | - |
-| Mr. Game | 1_226 | 386 | - | - |
-| Ninja Boy | 1_0 | 1 | 44, 28 | - |
-| Nurse Joy | 1_133 | 335 | - | - |
-| Old Man (Ultimate Move Tutor) | 1_128 | 330 | - | - |
-| Old Woman | 1_19 | 18 | - | - |
-| Old Woman (Dragon Tutor) | 1_129 | 331 | - | - |
-| Parasol Lady | 1_52 | 55 | 80 | - |
-| Persian Statue (Rocket Hideout) | 1_111 | 287 | - | - |
-| Picnicker | 1_142 | 346 | - | 5 |
-| Picnicker (female) | 1_50 | 53 | 5 | - |
-| Player's mother | 1_159 | 365 | - | - |
-| Poké Kid (Pikachu Costume) | 1_68 | 71 | 22 | - |
-| Pokéball | 1_94 | 87 | - | - |
-| Pokéball in glass | 1_238 | 402 | - | - |
-| Pokéfan (female) | 1_17 | 16 | 21 | - |
-| Pokéfan (male) | 1_16 | 15 | 20 | - |
-| Pokéfan (male) | 1_126 | 328 | - | 20 |
-| PokéManiac (male) | 1_184 | 377 | - | 68 |
-| Pokémon Breeder (female) / Aroma Lady | 1_12 | 12 | 17, 7 | - |
-| Pokémon Breeder (male) | 1_8 | 9 | 16 | - |
-| Pokémon Center NPC (Blue-haired) | 1_135 | 337 | - | - |
-| Pokémon Center NPC (Brown-haired) | 1_134 | 336 | - | - |
-| Pokemon League Door | 1_112 | 290 | - | - |
-| Pokémon Ranger (female) / Ace Trainer (female) / Bird Keeper (female) | 1_14 | 14 | 40, 25, 30 | - |
-| Pokémon Ranger (male) / Ace Trainer (male) / Dragon Tamer | 1_10 | 11 | 39, 24, 29 | - |
-| Policeman | 1_37 | 34 | 38 | 38 |
-| Primo | 1_189 | 384 | - | - |
-| Professor Elm | 1_54 | 99 | - | - |
-| Professor Oak | 1_160 | 366 | - | - |
-| Psychic (female) | 1_145 | 351 | - | 49 |
-| Psychic (male) | 1_33 | 70 | 49, 50 | - |
-| Pushable Rock | 1_91 | 84 | - | - |
-| Rancher (male) | 1_42 | 41 | 71 | - |
-| Red | 1_170 | 211 | - | - |
-| Red's Mom | 1_192 | 393 | - | - |
-| Reporter (female) | 1_31 | 22 | 84 | - |
-| Rich Boy | 1_27 | 62 | 32, 51 | - |
-| Rich Lady | 1_28 | 63 | 33 | - |
-| Riley | 1_63 | 142 | 91 | - |
-| Rocket Boss Giovanni | 1_225 | 385 | - | - |
-| Rocket Executive Archer | 1_176 | 224 | - | - |
-| Rocket Executive Ariana | 1_175 | 223 | - | 114 |
-| Rocket Executive Petrel | 1_244 | 293 | - | - |
-| Rocket Executive Proton | 1_245 | 294 | - | 117 |
-| Rocket Grunt (female) | 1_173 | 221 | - | 62 |
-| Rocket Grunt (male) | 1_174 | 222 | - | 55 |
-| Rotom's Room Fan | 1_198 | 410 | - | - |
-| Rotom's Room Lawn Mower | 1_196 | 413 | - | - |
-| Rotom's Room Microwave Oven | 1_200 | 409 | - | - |
-| Rotom's Room Refrigerator | 1_197 | 411 | - | - |
-| Rotom's Room Washing Machine | 1_199 | 412 | - | - |
-| Roughneck | 1_36 | 31 | 57 | - |
-| Ruin Maniac | 1_47 | 50 | 48 | - |
-| Sage | 1_172 | 220 | - | 79 |
-| Sailor | 1_53 | 56 | 46 | - |
-| Sailor | 1_144 | 348 | - | 46 |
-| School Kid (female) | 1_7 | 8 | 61 | - |
-| School Kid (male) | 1_2 | 3 | 60 | - |
-| School Kid (male) | 1_67 | 146 | - | 60 |
-| Scientist (female) | 1_26 | 30 | - | - |
-| Scientist (male) / Super Nerd | 1_25 | 29 | 78 | 113 |
-| Scroll (Solidarity Room) | 1_240 | 397 | - | - |
-| Ship Captain | 1_182 | 236 | - | - |
-| Shop Assistant (female) | 1_24 | 25 | - | - |
-| Shop Assistant (male) | 1_23 | 24 | - | - |
-| Shop Clerk (PokéMart) | 1_132 | 334 | - | - |
-| Silver (rival) | 1_58 | 148 | - | - |
-| Silver Trophy | 1_230 | 376 | - | - |
-| Skier (female) | 1_22 | 33 | - | 56 |
-| Socialite | 1_40 | 37 | 35 | - |
-| Stone Tablet (Solidarity Room) | 1_239 | 210 | - | - |
-| Super Nerd | 1_136 | 338 | - | 78 |
-| Swimmer (female) | 1_139 | 343 | - | 43 |
-| Swimmer (male) | 1_138 | 342 | - | 42 |
-| Teacher/Pokéfan Female/Chuck's Wife | 1_127 | 329 | - | 21, 77 |
-| Tower Tycoon Palmer | 1_61 | 169 | - | - |
-| Twins | 1_114 | 316 | - | 8 |
-| Veteran (male) | 1_18 | 17 | 27 | - |
-| Waiter | 1_29 | 59 | 81 | - |
-| Waitress | 1_30 | 60 | 26 | - |
-| Wi-Fi Plaza Female NPC (Pokémon Center) | 1_102 | 286 | - | - |
-| Wi-Fi Plaza Male NPC (Pokémon Center) | 1_101 | 285 | - | - |
-| Woman | 1_123 | 325 | - | - |
-| Worker (male) | 1_41 | 40 | 59 | - |
-| Youngster | 1_3 | 4 | 2 | - |
-| Youngster | 1_115 | 317 | - | 2 |
+| Sprite | Graphics (NSBTX) | Overworld IDs | Eyes-met trainer class |
+| --- | --- | --- | --- |
+| Ace Trainer (female, also Double Team) | 1_125 | 327 | 25, 121 |
+| Ace Trainer (male, also Double Team) | 1_122 | 324 | 24, 121 |
+| Ace Trainer Snowy (female) | 1_15 | 69 | - |
+| Ace Trainer Snowy (male) | 1_11 | 68 | - |
+| Apricorn (Black) | 1_260 | 276 | - |
+| Apricorn (Blue) | 1_259 | 272 | - |
+| Apricorn (Green) | 1_261 | 273 | - |
+| Apricorn (Pink) | 1_264 | 274 | - |
+| Apricorn (Red) | 1_262 | 270 | - |
+| Apricorn (White) | 1_263 | 275 | - |
+| Apricorn (Yellow) | 1_265 | 271 | - |
+| Apricorn tree (Black) | 1_253 | 269 | - |
+| Apricorn tree (Blue) | 1_252 | 265 | - |
+| Apricorn tree (empty) | 1_251 | 262 | - |
+| Apricorn tree (Green) | 1_254 | 266 | - |
+| Apricorn tree (Pink) | 1_257 | 267 | - |
+| Apricorn tree (Red) | 1_255 | 263 | - |
+| Apricorn tree (White) | 1_256 | 268 | - |
+| Apricorn tree (Yellow) | 1_258 | 264 | - |
+| Arcade Star Dahlia | 1_106 | 280 | - |
+| Artist (male) | 1_45 | 44 | - |
+| Baby Boy | 1_113 | 315 | - |
+| Baby Girl | 1_1 | 2 | - |
+| Battle Frontier Assistant (female) | 1_109 | 283 | - |
+| Battle Frontier Assistant (male) | 1_108 | 282 | - |
+| Battle Frontier Receptionist (female) | 1_110 | 284 | - |
+| Battle Girl | 1_6 | 7 | - |
+| Beauty | 1_13 | 13 | - |
+| Beauty (also Young Couple) | 1_124 | 326 | 36, 122 |
+| Biker (male) | 1_179 | 229 | 65 |
+| Bill | 1_181 | 235 | - |
+| Black Belt | 1_48 | 51 | - |
+| Black Belt | 1_140 | 344 | 14 |
+| Boarder (male) | 1_177 | 225 | 115 |
+| Breakable Rock | 1_92 | 85 | - |
+| Bronze Trophy | 1_231 | 379 | - |
+| Buck | 1_64 | 143 | - |
+| Bug Catcher | 1_4 | 5 | - |
+| Bug Catcher | 1_116 | 318 | 6 |
+| Burglar | 1_171 | 218 | 63 |
+| Cameraman | 1_32 | 23 | - |
+| Camper | 1_141 | 345 | 4 |
+| Camper (male) | 1_49 | 52 | - |
+| Castle Valet Darach | 1_105 | 279 | - |
+| Champion Cynthia | 1_60 | 422 | - |
+| Champion Lance | 1_158 | 364 | - |
+| Champion Steven Stone | 1_59 | 421 | - |
+| Cheryl | 1_62 | 141 | - |
+| Clefairy Doll | 1_242 | 234 | - |
+| Clown | 1_44 | 43 | - |
+| Collector (male) | 1_34 | 19 | - |
+| Cowgirl | 1_43 | 42 | - |
+| Cuttable Tree | 1_93 | 86 | - |
+| Cyclist (female) | 1_21 | 39 | - |
+| Cyclist (male) | 1_20 | 38 | - |
+| Daisy Oak | 1_191 | 392 | - |
+| Dawn | 1_86 | 197 | - |
+| Dawn (D/P) | 1_214 | 239 | - |
+| Dawn (HM Summon) | 1_76 | 177 | - |
+| Dawn (Pt) | 1_247 | 296 | - |
+| Dawn Watering Can/Sprayduck | 1_78 | 181 | - |
+| Deliveryman (Green) | 1_56 | 193 | - |
+| Deliveryman (Orange) | 1_250 | 299 | - |
+| Deliveryman (Red) | 1_193 | 394 | - |
+| Department Store Clerk (female) | 1_212 | 427 | - |
+| DJ Mary (Goldenrod Radio Tower) | 1_190 | 389 | - |
+| Elder Li | 1_227 | 387 | - |
+| Elite Four Bruno | 1_156 | 362 | - |
+| Elite Four Karen | 1_157 | 363 | - |
+| Elite Four Koga | 1_155 | 361 | - |
+| Elite Four Will | 1_154 | 360 | - |
+| Ethan (Bike) | 1_71 | 21 | - |
+| Ethan (Contest Uniform) | 1_99 | 407 | - |
+| Ethan (Fishing) | 1_79 | 188 | - |
+| Ethan (Heal) | 1_89 | 200 | - |
+| Ethan (Ladder) | 1_81 | 248 | - |
+| Ethan (Save) | 1_87 | 198 | - |
+| Ethan (Shake Apricorn) | 1_207 | 423 | - |
+| Ethan (Statue) / Male Player Statue (Pokéathlon Dome) | 1_232 | 403 | - |
+| Ethan (Surf) | 1_73 | 178 | - |
+| Ethan (Team Rocket Heal) | 1_97 | 260 | - |
+| Ethan (Team Rocket Uniform Saving) | 1_248 | 297 | - |
+| Ethan (Team Rocket Uniform) | 1_95 | 258 | - |
+| Ethan (Walking / Running) | 1_69 | 0 | - |
+| Eusine | 1_187 | 382 | - |
+| Factory Head Thorton | 1_103 | 277 | - |
+| Firebreather | 1_178 | 227 | 64 |
+| Fisherman | 1_51 | 54 | - |
+| Fisherman | 1_143 | 347 | 11 |
+| Gentleman | 1_39 | 36 | - |
+| Gentleman | 1_137 | 341 | 34 |
+| Girl | 1_119 | 321 | - |
+| Girl (Pigtails) | 1_118 | 320 | - |
+| Gold Trophy | 1_229 | 350 | - |
+| Golden Clothes | 1_234 | 399 | - |
+| Golden Flag | 1_235 | 400 | - |
+| Golden PokéGear | 1_236 | 401 | - |
+| Golden Running Shoes | 1_237 | 398 | - |
+| Guitarist | 1_9 | 10 | - |
+| Guitarist / Bird Keeper (also Young Couple) | 1_121 | 323 | 52, 69, 122 |
+| Gym Guide | 1_57 | 168 | - |
+| Hall Matron Argenta | 1_104 | 278 | - |
+| Handheld Gamer Boy | 1_161 | 367 | - |
+| Hazard Barrier | 1_243 | 349 | - |
+| Hiker | 1_35 | 20 | - |
+| Hiker | 1_131 | 333 | 9 |
+| Ice Block | 1_195 | 406 | - |
+| Idol (female) | 1_38 | 35 | - |
+| Jogger (male) | 1_46 | 45 | - |
+| Juggler | 1_185 | 378 | 31 |
+| Kimono Girl | 1_180 | 232 | - |
+| Kurt | 1_223 | 233 | - |
+| Lady Caitlin | 1_107 | 281 | - |
+| Large Man (Move Reminder) | 1_130 | 332 | - |
+| Lass | 1_5 | 6 | - |
+| Lass | 1_117 | 319 | 3 |
+| Leader Blaine | 1_168 | 374 | - |
+| Leader Blue | 1_169 | 375 | - |
+| Leader Brock | 1_167 | 373 | - |
+| Leader Bugsy | 1_147 | 353 | - |
+| Leader Byron | 1_221 | 132 | - |
+| Leader Candice | 1_220 | 131 | - |
+| Leader Chuck | 1_150 | 356 | - |
+| Leader Clair | 1_153 | 359 | - |
+| Leader Crasher Wake | 1_217 | 128 | - |
+| Leader Erika | 1_165 | 371 | - |
+| Leader Falkner | 1_146 | 352 | - |
+| Leader Fantina | 1_219 | 130 | - |
+| Leader Gardenia | 1_216 | 127 | - |
+| Leader Janine | 1_166 | 372 | - |
+| Leader Jasmine | 1_151 | 357 | - |
+| Leader Lt. Surge | 1_162 | 368 | - |
+| Leader Maylene | 1_218 | 129 | - |
+| Leader Misty | 1_164 | 370 | - |
+| Leader Morty | 1_149 | 355 | - |
+| Leader Pryce | 1_152 | 358 | - |
+| Leader Roark | 1_215 | 126 | - |
+| Leader Sabrina | 1_163 | 369 | - |
+| Leader Volkner | 1_222 | 133 | - |
+| Leader Whitney | 1_148 | 354 | - |
+| Lucas | 1_85 | 196 | - |
+| Lucas (D/P) | 1_213 | 238 | - |
+| Lucas (HM Summon) | 1_75 | 176 | - |
+| Lucas (Pt) | 1_246 | 295 | - |
+| Lucas Watering Can/Sprayduck | 1_77 | 180 | - |
+| Lyra (Bike) | 1_72 | 98 | - |
+| Lyra (Contest Uniform) | 1_100 | 408 | - |
+| Lyra (Fishing) | 1_80 | 189 | - |
+| Lyra (Heal) | 1_90 | 201 | - |
+| Lyra (Ladder) | 1_82 | 249 | - |
+| Lyra (Save) | 1_88 | 199 | - |
+| Lyra (Shake Apricorn) | 1_208 | 424 | - |
+| Lyra (Statue) / Female Player Statue (Pokéathlon Dome) | 1_233 | 404 | - |
+| Lyra (Surf) | 1_74 | 179 | - |
+| Lyra (Team Rocket Heal) | 1_98 | 261 | - |
+| Lyra (Team Rocket Uniform Saving) | 1_249 | 298 | - |
+| Lyra (Team Rocket Uniform) | 1_96 | 259 | - |
+| Lyra (Walking / Running) | 1_70 | 97 | - |
+| Magnus (Pokéathlon Owner) | 1_188 | 383 | - |
+| Maid | 1_55 | 175 | - |
+| Man | 1_120 | 322 | - |
+| Marley | 1_66 | 145 | - |
+| Medal (Solidarity Room) | 1_241 | 396 | - |
+| Medium (Candles extinguished) | 1_84 | 250 | - |
+| Medium (Candles lit) | 1_83 | 219 | 82 |
+| Mira | 1_65 | 144 | - |
+| Mr. Game | 1_226 | 386 | - |
+| Ninja Boy | 1_0 | 1 | - |
+| Nurse Joy | 1_133 | 335 | - |
+| Old Man (Ultimate Move Tutor) | 1_128 | 330 | - |
+| Old Woman | 1_19 | 18 | - |
+| Old Woman (Dragon Tutor) | 1_129 | 331 | - |
+| Parasol Lady | 1_52 | 55 | - |
+| Persian Statue (Rocket Hideout) | 1_111 | 287 | - |
+| Picnicker | 1_142 | 346 | 5 |
+| Picnicker (female) | 1_50 | 53 | - |
+| Player's mother | 1_159 | 365 | - |
+| Poké Kid (Pikachu Costume) | 1_68 | 71 | - |
+| Pokéball | 1_94 | 87 | - |
+| Pokéball in glass | 1_238 | 402 | - |
+| Pokéfan (female) | 1_17 | 16 | - |
+| Pokéfan (male) | 1_16 | 15 | - |
+| Pokéfan (male) | 1_126 | 328 | 20 |
+| PokéManiac (male) | 1_184 | 377 | 68 |
+| Pokémon Breeder (female) / Aroma Lady | 1_12 | 12 | - |
+| Pokémon Breeder (male) | 1_8 | 9 | - |
+| Pokémon Center NPC (Blue-haired) | 1_135 | 337 | - |
+| Pokémon Center NPC (Brown-haired) | 1_134 | 336 | - |
+| Pokemon League Door | 1_112 | 290 | - |
+| Pokémon Ranger (female) / Ace Trainer (female) / Bird Keeper (female) | 1_14 | 14 | - |
+| Pokémon Ranger (male) / Ace Trainer (male) / Dragon Tamer | 1_10 | 11 | - |
+| Policeman | 1_37 | 34 | 38 |
+| Primo | 1_189 | 384 | - |
+| Professor Elm | 1_54 | 99 | - |
+| Professor Oak | 1_160 | 366 | - |
+| Psychic (female) | 1_145 | 351 | 49 |
+| Psychic (male) | 1_33 | 70 | - |
+| Pushable Rock | 1_91 | 84 | - |
+| Rancher (male) | 1_42 | 41 | - |
+| Red | 1_170 | 211 | - |
+| Red's Mom | 1_192 | 393 | - |
+| Reporter (female) | 1_31 | 22 | - |
+| Rich Boy | 1_27 | 62 | - |
+| Rich Lady | 1_28 | 63 | - |
+| Riley | 1_63 | 142 | - |
+| Rocket Boss Giovanni | 1_225 | 385 | - |
+| Rocket Executive Archer | 1_176 | 224 | - |
+| Rocket Executive Ariana | 1_175 | 223 | 114 |
+| Rocket Executive Petrel | 1_244 | 293 | - |
+| Rocket Executive Proton | 1_245 | 294 | 117 |
+| Rocket Grunt (female) | 1_173 | 221 | 62 |
+| Rocket Grunt (male) | 1_174 | 222 | 55 |
+| Rotom's Room Fan | 1_198 | 410 | - |
+| Rotom's Room Lawn Mower | 1_196 | 413 | - |
+| Rotom's Room Microwave Oven | 1_200 | 409 | - |
+| Rotom's Room Refrigerator | 1_197 | 411 | - |
+| Rotom's Room Washing Machine | 1_199 | 412 | - |
+| Roughneck | 1_36 | 31 | - |
+| Ruin Maniac | 1_47 | 50 | - |
+| Sage | 1_172 | 220 | 79 |
+| Sailor | 1_53 | 56 | - |
+| Sailor | 1_144 | 348 | 46 |
+| School Kid (female) | 1_7 | 8 | - |
+| School Kid (male) | 1_2 | 3 | - |
+| School Kid (male) | 1_67 | 146 | 60 |
+| Scientist (female) | 1_26 | 30 | - |
+| Scientist (male) / Super Nerd | 1_25 | 29 | 113 |
+| Scroll (Solidarity Room) | 1_240 | 397 | - |
+| Ship Captain | 1_182 | 236 | - |
+| Shop Assistant (female) | 1_24 | 25 | - |
+| Shop Assistant (male) | 1_23 | 24 | - |
+| Shop Clerk (PokéMart) | 1_132 | 334 | - |
+| Silver (rival) | 1_58 | 148 | - |
+| Silver Trophy | 1_230 | 376 | - |
+| Skier (female) | 1_22 | 33 | 56 |
+| Socialite | 1_40 | 37 | - |
+| Stone Tablet (Solidarity Room) | 1_239 | 210 | - |
+| Super Nerd | 1_136 | 338 | 78 |
+| Swimmer (female) | 1_139 | 343 | 43 |
+| Swimmer (male) | 1_138 | 342 | 42 |
+| Teacher/Pokéfan Female/Chuck's Wife | 1_127 | 329 | 21, 77 |
+| Tower Tycoon Palmer | 1_61 | 169 | - |
+| Twins | 1_114 | 316 | 8 |
+| Veteran (male) | 1_18 | 17 | - |
+| Waiter | 1_29 | 59 | - |
+| Waitress | 1_30 | 60 | - |
+| Wi-Fi Plaza Female NPC (Pokémon Center) | 1_102 | 286 | - |
+| Wi-Fi Plaza Male NPC (Pokémon Center) | 1_101 | 285 | - |
+| Woman | 1_123 | 325 | - |
+| Worker (male) | 1_41 | 40 | - |
+| Youngster | 1_3 | 4 | - |
+| Youngster | 1_115 | 317 | 2 |
 
 </FilterableSortableTable>
 
@@ -1714,9 +1714,195 @@ In the overlay 1 graphics table, these IDs share object callback index `15` and 
 ### Other Overworld Sprites
 **Location**: `/a/1/7/9`
 
-:::info
-The purpose/use of these graphics is undocumented.
-:::
+HGSS retains all 315 files from [Platinum's `/graphic/wifi2dchar.narc`](pt-sprite_locations#other-overworld-sprites) byte-for-byte. Lucas and Dawn moved from files 13–16 to 315–318, leaving 13–16 for Ethan and Lyra.
+
+[Battle Frontier trainer mappings](/docs/generation-iv/guides/overworld_sprites#battle-frontier-trainer-overworlds) use overlay 80 to map trainer classes to Frontier OW IDs and overlay 42 to map those IDs to graphics indices. For example, Black Belt (class 14) uses Frontier OW 51 and graphics index 7 (palette 27, image 28).
+
+Graphics index `i` selects palette `2i + 13` (RLCN) and image `2i + 14` (RGCN).
+
+The Vs. Recorder reads these graphics directly, bypassing overlay 42. It uses indices 0–1 for the player and 2–17 for multiplayer avatars. The Frontier Record screen uses 56 (Palmer), 139 (Thorton), 140 (Argenta) and 142 (Dahlia). Darach and Caitlin share a combined sprite in another narc entirely (`/a/1/9/1` files 89-92).
+
+Changing overlay 42's mappings for indices 2–17 can also affect the [Pal Pad](#pal-pad-avatars), which uses (yet more) separate graphics.
+
+<details>
+<summary>Click to view details</summary>
+
+Members 0–2 contain a cell (RECN), animation (RNAN) and image (RGCN). Members 3–12 are five cell and animation pairs.
+
+A dash under Frontier OW ID marks one of the 72 graphics indices unmapped in overlay 42. The Frontier trainer class column lists explicit vanilla overlay 80 mappings only. Missing classes, including [Scientist (41)](/docs/generation-iv/guides/overworld_sprites#battle-frontier-trainer-overworlds), default to Frontier OW 3 (male School Kid).
+
+<FilterableSortableTable>
+
+| Sprite | Graphics index | Frontier OW ID | Frontier trainer class | Palette (RLCN) | Image (RGCN) |
+| --- | --- | --- | --- | --- | --- |
+| Ethan / Male Protagonist | 0 | 0 | - | 9_13 | 9_14 |
+| Lyra / Female Protagonist | 1 | 97 | - | 9_15 | 9_16 |
+| School Kid (male) | 2 | 3 | 60 | 9_17 | 9_18 |
+| Bug Catcher | 3 | 5 | 6 | 9_19 | 9_20 |
+| Ace Trainer (male) | 4 | 11 | 39, 24, 29 | 9_21 | 9_22 |
+| Roughneck | 5 | 31 | 57 | 9_23 | 9_24 |
+| Ruin Maniac | 6 | 50 | 48 | 9_25 | 9_26 |
+| Black Belt | 7 | 51 | 14 | 9_27 | 9_28 |
+| Rich Boy | 8 | 62 | 32, 51 | 9_29 | 9_30 |
+| Psychic (male) | 9 | 70 | 49, 50 | 9_31 | 9_32 |
+| Lass | 10 | 6 | 3 | 9_33 | 9_34 |
+| Battle Girl | 11 | 7 | 10 | 9_35 | 9_36 |
+| Beauty | 12 | 13 | 36 | 9_37 | 9_38 |
+| Ace Trainer (female) | 13 | 14 | 40, 25, 30 | 9_39 | 9_40 |
+| Idol (female) | 14 | 35 | 85 | 9_41 | 9_42 |
+| Socialite | 15 | 37 | 35 | 9_43 | 9_44 |
+| Cowgirl | 16 | 42 | 18 | 9_45 | 9_46 |
+| Rich Lady | 17 | 63 | 33 | 9_47 | 9_48 |
+| Youngster | 18 | 4 | 2 | 9_49 | 9_50 |
+| School Kid (female) | 19 | 8 | 61 | 9_51 | 9_52 |
+| Camper (male) | 20 | 52 | 4 | 9_53 | 9_54 |
+| Picnicker (female) | 21 | 53 | 5 | 9_55 | 9_56 |
+| Twin | 22 | 2 | 45 | 9_57 | 9_58 |
+| Pokéfan (male) | 23 | 15 | 20 | 9_59 | 9_60 |
+| Pokéfan (female) | 24 | 16 | 21 | 9_61 | 9_62 |
+| Waiter | 25 | 59 | 81 | 9_63 | 9_64 |
+| Waitress | 26 | 60 | 26 | 9_65 | 9_66 |
+| Pokémon Breeder (male) | 27 | 9 | 16 | 9_67 | 9_68 |
+| Pokémon Breeder (female) | 28 | 12 | 17, 7 | 9_69 | 9_70 |
+| Cameraman | 29 | 23 | 83 | 9_71 | 9_72 |
+| Reporter (female) | 30 | 22 | 84 | 9_73 | 9_74 |
+| Rancher (male) | 31 | 41 | 71 | 9_75 | 9_76 |
+| Cyclist (male) | 32 | 38 | 12 | 9_77 | 9_78 |
+| Cyclist (female) | 33 | 39 | 13 | 9_79 | 9_80 |
+| Veteran (male) | 34 | 17 | 27 | 9_81 | 9_82 |
+| Ace Trainer Snowy (male) | 35 | 68 | 53 | 9_83 | 9_84 |
+| Ace Trainer Snowy (female) | 36 | 69 | 54 | 9_85 | 9_86 |
+| Ninja Boy / Baby Boy | 37 | 1 | 44, 28 | 9_87 | 9_88 |
+| Jogger (male) | 38 | 45 | 19 | 9_89 | 9_90 |
+| Fisherman | 39 | 54 | 11 | 9_91 | 9_92 |
+| Sailor | 40 | 56 | 46 | 9_93 | 9_94 |
+| Hiker | 41 | 20 | 9 | 9_95 | 9_96 |
+| Guitarist / Bird Keeper | 42 | 10 | 52 | 9_97 | 9_98 |
+| Collector (male) | 43 | 19 | 37 | 9_99 | 9_100 |
+| Scientist (male) | 44 | 29 | 78 | 9_101 | 9_102 |
+| Gentleman | 45 | 36 | 34 | 9_103 | 9_104 |
+| Worker (male) | 46 | 40 | 59 | 9_105 | 9_106 |
+| Clown | 47 | 43 | 58 | 9_107 | 9_108 |
+| Policeman | 48 | 34 | 38 | 9_109 | 9_110 |
+| Parasol Lady | 49 | 55 | 80 | 9_111 | 9_112 |
+| Poké Kid (Pikachu Costume) | 50 | 71 | 22 | 9_113 | 9_114 |
+| Cheryl | 51 | 141 | 90 | 9_115 | 9_116 |
+| Riley | 52 | 142 | 91 | 9_117 | 9_118 |
+| Marley | 53 | 143 | 92 | 9_119 | 9_120 |
+| Buck | 54 | 144 | 93 | 9_121 | 9_122 |
+| Mira | 55 | 145 | 94 | 9_123 | 9_124 |
+| Tower Tycoon Palmer | 56 | 169 | - | 9_125 | 9_126 |
+| Torchic | 57 | - | - | 9_127 | 9_128 |
+| Artist (male) | 58 | 44 | 15 | 9_129 | 9_130 |
+| Scientist (female) | 59 | 30 | - | 9_131 | 9_132 |
+| Baby in a Stroller | 60 | - | - | 9_133 | 9_134 |
+| Briefcase | 61 | - | - | 9_135 | 9_136 |
+| Drifloon | 62 | - | - | 9_137 | 9_138 |
+| Tuber (male) | 63 | - | - | 9_139 | 9_140 |
+| Tuber (female) | 64 | - | - | 9_141 | 9_142 |
+| Elite Four Aaron | 65 | - | - | 9_143 | 9_144 |
+| Elite Four Bertha | 66 | - | - | 9_145 | 9_146 |
+| Elite Four Flint | 67 | - | - | 9_147 | 9_148 |
+| Elite Four Lucian | 68 | - | - | 9_149 | 9_150 |
+| Starly (Lake Verity) | 69 | - | - | 9_151 | 9_152 |
+| Snowpoint City NPC (male) | 70 | - | - | 9_153 | 9_154 |
+| Champion Cynthia | 71 | - | - | 9_155 | 9_156 |
+| Professor Rowan | 72 | - | - | 9_157 | 9_158 |
+| Handheld Gamer Boy | 73 | - | - | 9_159 | 9_160 |
+| Skitty | 74 | - | - | 9_161 | 9_162 |
+| Ice Rock | 75 | - | - | 9_163 | 9_164 |
+| Galactic Boss Cyrus | 76 | - | - | 9_165 | 9_166 |
+| Galactic Grunt (male) | 77 | - | - | 9_167 | 9_168 |
+| Galactic Grunt (female) | 78 | - | - | 9_169 | 9_170 |
+| Snowpoint City NPC (female) | 79 | - | - | 9_171 | 9_172 |
+| Galactic Commander Mars | 80 | - | - | 9_173 | 9_174 |
+| Galactic Commander Saturn | 81 | - | - | 9_175 | 9_176 |
+| Galactic Commander Jupiter | 82 | - | - | 9_177 | 9_178 |
+| Shroomish | 83 | - | - | 9_179 | 9_180 |
+| Psyduck | 84 | - | - | 9_181 | 9_182 |
+| Magikarp (drained Lake Valor) | 85 | - | - | 9_183 | 9_184 |
+| Leader Roark | 86 | - | - | 9_185 | 9_186 |
+| Leader Gardenia | 87 | - | - | 9_187 | 9_188 |
+| Leader Crasher Wake | 88 | - | - | 9_189 | 9_190 |
+| Leader Maylene | 89 | - | - | 9_191 | 9_192 |
+| Leader Fantina | 90 | - | - | 9_193 | 9_194 |
+| Leader Candice | 91 | - | - | 9_195 | 9_196 |
+| Leader Byron | 92 | - | - | 9_197 | 9_198 |
+| Leader Volkner | 93 | - | - | 9_199 | 9_200 |
+| Maid (Pokémon Mansion) | 94 | 175 | - | 9_201 | 9_202 |
+| Player's mother (D/P/Pt) | 95 | - | - | 9_203 | 9_204 |
+| Middle-aged Man (Mr. Backlot) | 96 | - | - | 9_205 | 9_206 |
+| Middle-aged Woman | 97 | - | - | 9_207 | 9_208 |
+| Leader Jasmine (D/P/Pt) | 98 | - | - | 9_209 | 9_210 |
+| Buneary | 99 | - | - | 9_211 | 9_212 |
+| Minun | 100 | - | - | 9_213 | 9_214 |
+| Moss Rock | 101 | - | - | 9_215 | 9_216 |
+| Old Man | 102 | - | - | 9_217 | 9_218 |
+| Expert (female) | 103 | 18 | - | 9_219 | 9_220 |
+| Old Woman (alternate) | 104 | - | - | 9_221 | 9_222 |
+| Professor Oak | 105 | - | - | 9_223 | 9_224 |
+| Pachirisu | 106 | - | - | 9_225 | 9_226 |
+| Nurse Joy | 107 | - | - | 9_227 | 9_228 |
+| Teala | 108 | - | - | 9_229 | 9_230 |
+| Receptionist (unused in Platinum's field graphics definitions) | 109 | - | - | 9_231 | 9_232 |
+| Clefairy | 110 | - | - | 9_233 | 9_234 |
+| Bollard | 111 | - | - | 9_235 | 9_236 |
+| Plusle | 112 | - | - | 9_237 | 9_238 |
+| Jigglypuff | 113 | - | - | 9_239 | 9_240 |
+| Barry (rival) | 114 | 148 | - | 9_241 | 9_242 |
+| Pushable Rock | 115 | 84 | - | 9_243 | 9_244 |
+| Shop Assistant (male) | 116 | 24 | - | 9_245 | 9_246 |
+| Shop Assistant (female) | 117 | 25 | - | 9_247 | 9_248 |
+| Skier (male) | 118 | - | - | 9_249 | 9_250 |
+| Skier (female) | 119 | - | - | 9_251 | 9_252 |
+| Uxie (static) | 120 | - | - | 9_253 | 9_254 |
+| Giratina (static) | 121 | - | - | 9_255 | 9_256 |
+| Heatran (static) | 122 | - | - | 9_257 | 9_258 |
+| Regigigas (static) | 123 | - | - | 9_259 | 9_260 |
+| Mesprit (static) | 124 | - | - | 9_261 | 9_262 |
+| Azelf (static) | 125 | - | - | 9_263 | 9_264 |
+| Dialga (static) | 126 | - | - | 9_265 | 9_266 |
+| Palkia (static) | 127 | - | - | 9_267 | 9_268 |
+| Arceus (static) | 128 | - | - | 9_269 | 9_270 |
+| Darkrai (static) | 129 | - | - | 9_271 | 9_272 |
+| Shaymin (static) | 130 | - | - | 9_273 | 9_274 |
+| Cresselia (static) | 131 | - | - | 9_275 | 9_276 |
+| Gym Guide | 132 | 168 | - | 9_277 | 9_278 |
+| Swimmer (male, in water) | 133 | - | - | 9_279 | 9_280 |
+| Swimmer (female, in water) | 134 | - | - | 9_281 | 9_282 |
+| Cuttable Tree | 135 | 86 | - | 9_283 | 9_284 |
+| Underground vent (Sinnoh) | 136 | - | - | 9_285 | 9_286 |
+| Machop (carrying rocks in Oreburgh City) | 137 | - | - | 9_287 | 9_288 |
+| Department Store Clerk (female, Veilstone City) | 138 | - | - | 9_289 | 9_290 |
+| Factory Head Thorton | 139 | 277 | - | 9_291 | 9_292 |
+| Hall Matron Argenta | 140 | 278 | - | 9_293 | 9_294 |
+| Castle Valet Darach | 141 | 279 | - | 9_295 | 9_296 |
+| Arcade Star Dahlia | 142 | 280 | - | 9_297 | 9_298 |
+| Lady Caitlin | 143 | 281 | - | 9_299 | 9_300 |
+| Battle Frontier Single Battle Attendant | 144 | 282 | - | 9_301 | 9_302 |
+| Battle Frontier Multi Battle Attendant | 145 | 283 | - | 9_303 | 9_304 |
+| Battle Frontier Booth Attendant | 146 | 284 | - | 9_305 | 9_306 |
+| Wi-Fi Plaza Attendant (male) | 147 | 285 | - | 9_307 | 9_308 |
+| Wi-Fi Plaza Attendant (female) | 148 | 286 | - | 9_309 | 9_310 |
+| Lucas (D/P) | 149 | 238 | - | 9_311 | 9_312 |
+| Dawn (D/P) | 150 | 239 | - | 9_313 | 9_314 |
+| Lucas (Pt) | 151 | 295 | - | 9_315 | 9_316 |
+| Dawn (Pt) | 152 | 296 | - | 9_317 | 9_318 |
+
+</FilterableSortableTable>
+
+</details>
+
+### Pal Pad Avatars
+**Location**: `/a/1/8/6`
+
+The Pal Pad uses overlay 42's graphics index `i` (2–17) to select image `i - 1`. For example, Black Belt (index 7) uses image 6.
+
+| Members | Resource |
+| --- | --- |
+| 0 | Shared palette (RLCN) |
+| 1–16 | Avatar images (RGCN) |
+| 17–48 | Cell (RECN) and animation (RNAN) pairs in avatar order |
 
 ### HM Cut-In Sprites
 **Location**: `/a/0/9/3`
